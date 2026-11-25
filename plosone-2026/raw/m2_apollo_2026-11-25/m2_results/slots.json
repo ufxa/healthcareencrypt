@@ -1,0 +1,69 @@
+{
+ "replica": "replica-000",
+ "workers": 16,
+ "runs": [
+  {
+   "batch_slots": 2400,
+   "real_records": 2400,
+   "wall_s": 534.274396724999,
+   "encrypt_ms": 44109.40535366535,
+   "input_ciphertext_bytes": 6857794,
+   "ms_per_real_record": 222.61433196874955,
+   "ms_per_slot_at_capacity": 222.61433196874955,
+   "auroc_he": 0.8320427164056236,
+   "auroc_clear": 0.8320427164056236,
+   "max_abs_prob_diff": 2.083530424235036e-05
+  },
+  {
+   "batch_slots": 16384,
+   "real_records": 2400,
+   "wall_s": 526.8224404752254,
+   "encrypt_ms": 29682.563792914152,
+   "input_ciphertext_bytes": 6858018,
+   "ms_per_real_record": 219.5093501980106,
+   "ms_per_slot_at_capacity": 32.15468997041171,
+   "auroc_he": 0.8320427164056236,
+   "auroc_clear": 0.8320427164056236,
+   "max_abs_prob_diff": 2.0796617249851934e-05
+  }
+ ],
+ "host": {
+  "hostname": "[redacted]",
+  "cpu_model": "AMD EPYC 7713 64-Core Processor",
+  "cpus_available": 16,
+  "physical_cores_available": 16,
+  "slurm_cpus": 16,
+  "slurm_memory_bytes": 63350767616,
+  "scheduler_confines_cpus": true,
+  "memory_limit_bytes": 63350767616,
+  "torch_threads": 1,
+  "cuda_device": null,
+  "kernel": "5.14.0-503.14.1.el9_5.x86_64",
+  "versions": {
+   "python": "3.11.9",
+   "torch": "2.14.1+cpu",
+   "tenseal": "0.3.18",
+   "numpy": "2.4.6",
+   "scikit-learn": "1.9.1",
+   "scipy": "1.17.1",
+   "pandas": "3.0.6"
+  }
+ },
+ "job": {
+  "scheduler": "slurm",
+  "job_id": "205501",
+  "array_index": null,
+  "partition": "cpuq",
+  "node": "[redacted]",
+  "cpus_requested": "16",
+  "mem_requested_mb": "60416"
+ },
+ "dev_sha256": "eac2417ad1130b8be8575bf1ea3652d0ae56817da7fd99a7fd00767395209838",
+ "part_wall_s": 1084.5715079307556,
+ "memory": {
+  "process_tree_pss_peak_bytes": 42317605888,
+  "cgroup_memory_peak_bytes": 42533265408,
+  "max_rss_self_bytes": 3522326528,
+  "max_rss_largest_child_bytes": 5220126720
+ }
+}

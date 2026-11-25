@@ -1,0 +1,529 @@
+macro,valor,valor_bruto,fonte,rotulo,observacao
+\hmReluAuroc,0.8352,0.8352178192015882,data/results/m1_jbhi/m1_summary.json:per_method.plaintext.auroc_mean,medido,
+\hmReluAurocLo,0.8327,0.8326748484175082,data/results/m1_jbhi/m1_summary.json:per_method.plaintext.auroc_ci95[0],medido,
+\hmReluAurocHi,0.8378,0.8377607899856683,data/results/m1_jbhi/m1_summary.json:per_method.plaintext.auroc_ci95[1],medido,
+\hmSwapSevenClearAuroc,0.8251,0.8251226643916489,data/results/m1_jbhi/m1_summary.json:per_method.relu_swap_poly7_cleartext.auroc_mean,medido,
+\hmSwapSevenClearAurocLo,0.8235,0.8234860255477909,data/results/m1_jbhi/m1_summary.json:per_method.relu_swap_poly7_cleartext.auroc_ci95[0],medido,
+\hmSwapSevenClearAurocHi,0.8268,0.826759303235507,data/results/m1_jbhi/m1_summary.json:per_method.relu_swap_poly7_cleartext.auroc_ci95[1],medido,
+\hmSwapThreeClearAuroc,0.8175,0.8174853550466518,data/results/m1_jbhi/m1_summary.json:per_method.relu_swap_poly3_cleartext.auroc_mean,medido,
+\hmSwapThreeClearAurocLo,0.8157,0.8157246358767252,data/results/m1_jbhi/m1_summary.json:per_method.relu_swap_poly3_cleartext.auroc_ci95[0],medido,
+\hmSwapThreeClearAurocHi,0.8192,0.8192460742165784,data/results/m1_jbhi/m1_summary.json:per_method.relu_swap_poly3_cleartext.auroc_ci95[1],medido,
+\hmMOneGSevenAuroc,0.8328,0.8327897407704393,data/results/m1_jbhi/m1_summary.json:per_method.he_aat7.auroc_mean,medido,
+\hmMOneGSevenAurocLo,0.8310,0.8309844616007869,data/results/m1_jbhi/m1_summary.json:per_method.he_aat7.auroc_ci95[0],medido,
+\hmMOneGSevenAurocHi,0.8346,0.8345950199400918,data/results/m1_jbhi/m1_summary.json:per_method.he_aat7.auroc_ci95[1],medido,
+\hmMOneGThreeAuroc,0.8232,0.8232010528129846,data/results/m1_jbhi/m1_summary.json:per_method.he_aat3.auroc_mean,medido,
+\hmMOneGThreeAurocLo,0.8206,0.8205917444375451,data/results/m1_jbhi/m1_summary.json:per_method.he_aat3.auroc_ci95[0],medido,
+\hmMOneGThreeAurocHi,0.8258,0.8258103611884241,data/results/m1_jbhi/m1_summary.json:per_method.he_aat3.auroc_ci95[1],medido,
+\hmMOneGSevenClearAuroc,0.8328,0.8327894559184413,data/results/m1_jbhi/m1_summary.json:per_method.aat7_cleartext.auroc_mean,medido,
+\hmMOneGSevenClearAurocLo,0.8310,0.8309841086554324,data/results/m1_jbhi/m1_summary.json:per_method.aat7_cleartext.auroc_ci95[0],medido,
+\hmMOneGSevenClearAurocHi,0.8346,0.8345948031814503,data/results/m1_jbhi/m1_summary.json:per_method.aat7_cleartext.auroc_ci95[1],medido,
+\hmHThreeDauroc,$-$0.0024,-0.0024280784311491053,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - plaintext].diff_mean,medido,
+\hmHThreeDaurocLo,$-$0.0065,-0.00648209295047332,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - plaintext].diff_ci95[0],medido,
+\hmHThreeDaurocHi,$+$0.0016,0.0016259360881751093,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - plaintext].diff_ci95[1],medido,
+\hmMOneGThreeDauroc,$-$0.0120,-0.012016766388603616,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat3 - plaintext].diff_mean,medido,
+\hmMOneGThreeDaurocLo,$-$0.0159,-0.015887364167038957,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat3 - plaintext].diff_ci95[0],medido,
+\hmMOneGThreeDaurocHi,$-$0.0081,-0.008146168610168276,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat3 - plaintext].diff_ci95[1],medido,
+\hmRecoveredSevenDauroc,$+$0.0077,0.00766707637879045,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - relu_swap_poly7_cleartext].diff_mean,medido,
+\hmRecoveredSevenDaurocLo,$+$0.0047,0.00468838676675526,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - relu_swap_poly7_cleartext].diff_ci95[0],medido,
+\hmRecoveredSevenDaurocHi,$+$0.0106,0.010645765990825638,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - relu_swap_poly7_cleartext].diff_ci95[1],medido,
+\hmRecoveredThreeDauroc,$+$0.0057,0.005715697766333005,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat3 - relu_swap_poly3_cleartext].diff_mean,medido,
+\hmRecoveredThreeDaurocLo,$+$0.0022,0.0021846826824282704,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat3 - relu_swap_poly3_cleartext].diff_ci95[0],medido,
+\hmRecoveredThreeDaurocHi,$+$0.0092,0.00924671285023774,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat3 - relu_swap_poly3_cleartext].diff_ci95[1],medido,
+\hmSwapSevenClearDauroc,$-$0.0101,-0.010095154809939555,data/results/m1_jbhi/m1_summary.json:paired_auroc[relu_swap_poly7_cleartext - plaintext].diff_mean,medido,
+\hmSwapSevenClearDaurocLo,$-$0.0115,-0.01152663463504068,data/results/m1_jbhi/m1_summary.json:paired_auroc[relu_swap_poly7_cleartext - plaintext].diff_ci95[0],medido,
+\hmSwapSevenClearDaurocHi,$-$0.0087,-0.00866367498483843,data/results/m1_jbhi/m1_summary.json:paired_auroc[relu_swap_poly7_cleartext - plaintext].diff_ci95[1],medido,
+\hmCkksErrSevenDauroc,$+$0.0000,2.848519980003239e-07,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - aat7_cleartext].diff_mean,medido,
+\hmCkksErrSevenDaurocLo,$+$0.0000,-1.4473466040888452e-07,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - aat7_cleartext].diff_ci95[0],medido,
+\hmCkksErrSevenDaurocHi,$+$0.0000,7.144386564095323e-07,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - aat7_cleartext].diff_ci95[1],medido,
+\hmHThreeP,0.21,0.20848524106295696,data/results/m1_jbhi/m1_summary.json:paired_auroc[H3].paired_t_p,medido,
+\hmHThreeMargin,$-$0.003,-0.003,data/results/m1_jbhi/m1_summary.json:paired_auroc[H3].h3.threshold,assumido,margem fixada pelo humano em 2026-11-20 (ESTADO.md)
+\hmCkksProbErrSeven,2.5\times10^{-5},2.460268182624681e-05,data/results/m1_jbhi/avaliacao_clinica/tabelas/verificacoes_resumo.json:he_aat7,medido,usar em modo matemático: $\hmCkksProbErrSeven$
+\hmHThreeSignflipP,0.213,0.212890625,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - plaintext].signflip_p_two_sided_vs_0,medido,
+\hmHThreePatientLo,$-$0.0055,-0.005509756893062263,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - plaintext].patient_boot_ci95[0],medido,
+\hmHThreePatientHi,$+$0.0007,0.0007316922060220563,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - plaintext].patient_boot_ci95[1],medido,
+\hmHThreeTwolevelLo,$-$0.0071,-0.007060085256202936,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - plaintext].twolevel_boot_ci95[0],medido,
+\hmHThreeTwolevelHi,$+$0.0025,0.00254607125003029,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - plaintext].twolevel_boot_ci95[1],medido,
+\hmSwapSevenAuroc,0.8251,0.8251228068176477,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapSevenAurocLo,0.8235,0.8234862698717503,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapSevenAurocHi,0.8268,0.8267593437635451,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapSevenDauroc,$-$0.0101,-0.010095012383940538,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapSevenDaurocLo,$-$0.0115,-0.01152677261628058,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapSevenDaurocHi,$-$0.0087,-0.008663252151600496,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapSevenLatency,283.462,283.46179050922393,derivados_brutos.csv <- ANTERIOR/runs/*/latency.jsonl,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapThreeAuroc,0.8175,0.8174853550466518,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapThreeAurocLo,0.8157,0.8157246358767252,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapThreeAurocHi,0.8192,0.8192460742165784,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapThreeDauroc,$-$0.0177,-0.017732464154936622,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapThreeDaurocLo,$-$0.0189,-0.01886478117170841,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapThreeDaurocHi,$-$0.0166,-0.016600147138164836,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapThreeLatency,288.157,288.1567879199982,derivados_brutos.csv <- ANTERIOR/runs/*/latency.jsonl,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSwapSevenCkksVsClearMax,1.4\times10^{-6},1.424259990168153e-06,derivados_brutos.csv <- BRUTO/runs_m1/*/metrics.json x ANTERIOR/runs/*/metrics.json,medido,modo matemático; dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmReluEce,0.016,0.016291047773958817,"data/results/m1_jbhi/avaliacao_clinica/tabelas/calibracao_resumo.csv[plaintext,recalibrated].ece_mean",medido,
+\hmReluNbTen,0.087,0.08703703703703705,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_resumo.csv[plaintext,recalibrated,0.1].net_benefit_mean",medido,
+\hmReluSensTen,85.3,0.8533724340175952,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_resumo.csv[plaintext,risco>=0.10].sensitivity_mean",medido,
+\hmReluSpecTen,64.1,0.6410879067508499,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_resumo.csv[plaintext,risco>=0.10].specificity_mean",medido,
+\hmMOneGSevenEce,0.012,0.012089116967267683,"data/results/m1_jbhi/avaliacao_clinica/tabelas/calibracao_resumo.csv[he_aat7,recalibrated].ece_mean",medido,
+\hmMOneGSevenNbTen,0.087,0.08675925925925927,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_resumo.csv[he_aat7,recalibrated,0.1].net_benefit_mean",medido,
+\hmMOneGSevenSensTen,86.3,0.8627565982404691,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_resumo.csv[he_aat7,risco>=0.10].sensitivity_mean",medido,
+\hmMOneGSevenSpecTen,62.4,0.6241864983001457,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_resumo.csv[he_aat7,risco>=0.10].specificity_mean",medido,
+\hmMOneGThreeEce,0.012,0.011699597286920556,"data/results/m1_jbhi/avaliacao_clinica/tabelas/calibracao_resumo.csv[he_aat3,recalibrated].ece_mean",medido,
+\hmMOneGThreeNbTen,0.086,0.08551851851851852,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_resumo.csv[he_aat3,recalibrated,0.1].net_benefit_mean",medido,
+\hmMOneGThreeSensTen,86.5,0.8651026392961876,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_resumo.csv[he_aat3,risco>=0.10].sensitivity_mean",medido,
+\hmMOneGThreeSpecTen,60.8,0.607673627974745,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_resumo.csv[he_aat3,risco>=0.10].specificity_mean",medido,
+\hmSwapSevenEce,0.012,0.01241934079771267,"data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/calibracao_resumo.csv[he_medinfer,recalibrated].ece_mean",medido,
+\hmSwapSevenNbTen,0.085,0.08494444444444443,"data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/net_benefit_resumo.csv[he_medinfer,recalibrated,0.1].net_benefit_mean",medido,
+\hmSwapSevenSensTen,85.8,0.8577712609970675,"data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/pontos_de_operacao_resumo.csv[he_medinfer,risco>=0.10].sensitivity_mean",medido,
+\hmSwapSevenSpecTen,61.3,0.6125789218067021,"data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/pontos_de_operacao_resumo.csv[he_medinfer,risco>=0.10].specificity_mean",medido,
+\hmSwapThreeEce,0.014,0.013899315578987544,"data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/calibracao_resumo.csv[he_degree3,recalibrated].ece_mean",medido,
+\hmSwapThreeNbTen,0.084,0.0837175925925926,"data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/net_benefit_resumo.csv[he_degree3,recalibrated,0.1].net_benefit_mean",medido,
+\hmSwapThreeSensTen,85.4,0.8539589442815249,"data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/pontos_de_operacao_resumo.csv[he_degree3,risco>=0.10].sensitivity_mean",medido,
+\hmSwapThreeSpecTen,60.5,0.6053909664885867,"data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/pontos_de_operacao_resumo.csv[he_degree3,risco>=0.10].specificity_mean",medido,
+\hmReluLatency,0.002,0.0018838589638471603,data/results/m1_jbhi/m1_summary.json:per_method.plaintext.latency_ms_per_batch_mean (ms -> s),medido,
+\hmMOneGSevenLatency,324.841,324.84134775161743,data/results/m1_jbhi/m1_summary.json:per_method.he_aat7.latency_ms_per_batch_mean (ms -> s),medido,
+\hmMOneGThreeLatency,330.786,330.78626722335815,data/results/m1_jbhi/m1_summary.json:per_method.he_aat3.latency_ms_per_batch_mean (ms -> s),medido,
+\hmLrAuroc,0.8169,0.8168529836110402,data/results/m1_jbhi/m1_summary.json:extras.he_logreg.json.auroc_he,medido,
+\hmLrLogitErr,6.2\times10^{-7},6.190104926417916e-07,data/results/m1_jbhi/m1_summary.json:extras.he_logreg.json.max_abs_logit_error,medido,modo matemático; declarado para o leitor (auditoria D7: sem logits HE publicados)
+\hmCkksErrSevenAuroc,2.8\times10^{-7},2.848519980003239e-07,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - aat7_cleartext].diff_mean,medido,modo matemático
+\hmLrLatency,0.462,0.4618073754757643,data/results/m1_jbhi/m1_summary.json:extras.he_logreg.json.latency_ms_per_batch_mean (ms -> s),medido,
+\hmLrDauroc,$-$0.0184,-0.018364835590548113,derivados_brutos.csv <- BRUTO/extras/he_logreg.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrDaurocLo,$-$0.0209,-0.02090780637462812,derivados_brutos.csv <- BRUTO/extras/he_logreg.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrDaurocHi,$-$0.0158,-0.015821864806468106,derivados_brutos.csv <- BRUTO/extras/he_logreg.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrEce,0.015,0.015176585511480788,derivados_brutos.csv <- reprodução em claro de src/he_logreg.py + Platt na validação (gerar_derivados_brutos.py),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrNbTen,0.084,0.08435185185185184,derivados_brutos.csv <- reprodução em claro de src/he_logreg.py + Platt na validação (gerar_derivados_brutos.py),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrSensTen,85.0,0.8504398826979472,derivados_brutos.csv <- reprodução em claro de src/he_logreg.py + Platt na validação (gerar_derivados_brutos.py),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrSpecTen,61.7,0.6172899465760078,derivados_brutos.csv <- reprodução em claro de src/he_logreg.py + Platt na validação (gerar_derivados_brutos.py),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmDpAuroc,0.7763,0.7763012395334694,derivados_brutos.csv <- BRUTO/extras/dpsgd.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmDpAurocLo,0.7709,0.7708802961457246,derivados_brutos.csv <- BRUTO/extras/dpsgd.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmDpAurocHi,0.7817,0.7817221829212142,derivados_brutos.csv <- BRUTO/extras/dpsgd.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmDpDauroc,$-$0.0589,-0.05891657966811892,derivados_brutos.csv <- BRUTO/extras/dpsgd.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmDpDaurocLo,$-$0.0646,-0.06455434258399569,derivados_brutos.csv <- BRUTO/extras/dpsgd.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmDpDaurocHi,$-$0.0533,-0.05327881675224216,derivados_brutos.csv <- BRUTO/extras/dpsgd.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmDpLatency,0.003,0.0031860198974609376,derivados_brutos.csv <- BRUTO/extras/dpsgd.json (infer_time_ms_per_512),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmDpEpsilon,0.995,0.9946978615255005,data/results/m1_jbhi/m1_summary.json:extras.dpsgd.json.epsilon_actual_mean,medido,
+\hmSapsAuroc,0.6358,0.6357858773493448,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SAPS-I].auroc_mean,medido,
+\hmSapsAurocLo,0.6038,0.6038321037921119,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SAPS-I].auroc_ci95_low (bootstrap),medido,
+\hmSapsAurocHi,0.6690,0.6690247395943089,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SAPS-I].auroc_ci95_high (bootstrap),medido,
+\hmSapsEce,0.013,0.013055372222108513,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SAPS-I].ece_mean,medido,
+\hmSapsNbTen,0.057,0.05712326082696452,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SAPS-I].net_benefit_10_mean,medido,
+\hmSapsSensTen,81.5,0.8151515151515152,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SAPS-I].sensitivity_10_mean,medido,
+\hmSapsSpecTen,35.2,0.3524251805985552,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SAPS-I].specificity_10_mean,medido,
+\hmSapsDauroc,$-$0.2007,-0.20066078744097327,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[plaintext - SAPS-I].auroc_diff (sinal invertido),medido,
+\hmSapsDaurocLo,$-$0.2322,-0.2322261907369451,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[plaintext - SAPS-I].ci95_high (sinal invertido),medido,
+\hmSapsDaurocHi,$-$0.1693,-0.16931627482538422,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[plaintext - SAPS-I].ci95_low (sinal invertido),medido,
+\hmMOneGSevenMinusSaps,$+$0.198,0.19814992025518352,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[he_aat7 - SAPS-I].auroc_diff,medido,
+\hmMOneGSevenMinusSapsLo,$+$0.168,0.16774961645359363,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[he_aat7 - SAPS-I].ci95_low,medido,
+\hmMOneGSevenMinusSapsHi,$+$0.229,0.22876566768917808,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[he_aat7 - SAPS-I].ci95_high,medido,
+\hmSofaAuroc,0.6361,0.636103292991838,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SOFA].auroc_mean,medido,
+\hmSofaAurocLo,0.6049,0.6048985884104499,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SOFA].auroc_ci95_low (bootstrap),medido,
+\hmSofaAurocHi,0.6659,0.6658739759313621,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SOFA].auroc_ci95_high (bootstrap),medido,
+\hmSofaEce,0.018,0.017977969530884107,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SOFA].ece_mean,medido,
+\hmSofaNbTen,0.060,0.06006270821085635,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SOFA].net_benefit_10_mean,medido,
+\hmSofaSensTen,84.2,0.8424242424242424,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SOFA].sensitivity_10_mean,medido,
+\hmSofaSpecTen,34.2,0.3415892672858617,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/comparacao_escores_clinicos.csv[SOFA].specificity_10_mean,medido,
+\hmSofaDauroc,$-$0.2003,-0.20034337179848005,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[plaintext - SOFA].auroc_diff (sinal invertido),medido,
+\hmSofaDaurocLo,$-$0.2315,-0.23146503132631285,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[plaintext - SOFA].ci95_high (sinal invertido),medido,
+\hmSofaDaurocHi,$-$0.1697,-0.16968386401844443,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[plaintext - SOFA].ci95_low (sinal invertido),medido,
+\hmMOneGSevenMinusSofa,$+$0.198,0.1978325046126903,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[he_aat7 - SOFA].auroc_diff,medido,
+\hmMOneGSevenMinusSofaLo,$+$0.167,0.16740747292982636,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[he_aat7 - SOFA].ci95_low,medido,
+\hmMOneGSevenMinusSofaHi,$+$0.229,0.22903674851751432,data/results/m1_jbhi/avaliacao_clinica/tabelas/comparacao_escores_auroc_bootstrap.csv[he_aat7 - SOFA].ci95_high,medido,
+\hmNScorePatients,"2{,}268",2268.0,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/escores_modelo_logistico.json,medido,
+\hmNTestPatients,"2{,}400",2400.0,data/results/resultados_finais/avaliacao_clinica_physionet2012/tabelas/escores_modelo_logistico.json,medido,
+\hmNReplicas,10,10.0,data/results/m1_jbhi/m1_summary.json:replicas,medido,
+\hmNbThreshold,10,10.0,"scripts/clinical_utility.py:RISK_THRESHOLDS (0.10, em %)",assumido,limiar ilustrativo escolhido pelos autores
+\hmOursSPerRecord,0.677,676.7528078158696,derivados_brutos.csv <- BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmOursBatch,512,512.0,src/he_inference.py:run_he_eval (batch_size = 512),assumido,parâmetro de projeto
+\hmOursWorkers,16,16.0,derivados_brutos.csv <- BRUTO/runs_m1/*/manifest.json (workers),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrCores,1,1.0,derivados_brutos.csv <- BRUTO/extras/he_logreg.json (host.cpus_usable),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmOursLatencyOne,324.8,324.84134775161743,data/results/m1_jbhi/m1_summary.json:per_method.he_aat7.latency_ms_per_batch_mean (ms -> s),medido,"1 casa, para o texto"
+\hmLitHaqLatency,280.22,280.22,docs/artigo/referencias/tabela1_latencia.md [C030],literatura,"teste WBC inteiro, MLP; p. 17, Table 4"
+\hmLitHaqBatch,114,114.0,docs/artigo/referencias/tabela1_latencia.md [C030],literatura,um ciphertext por registro; p. 8
+\hmLitHaqPerSample,2.46,2.4580701754385967,derivado: 280.22 s / 114 amostras (tabela1_latencia.md [C030]),estimado,não está no PDF
+\hmLitPulidoLatency,39.84,39.84,docs/artigo/referencias/tabela1_latencia.md [C022],literatura,"uma requisição; p. 24, Table 8"
+\hmLitYeLatency,10.4,10.4,docs/artigo/referencias/tabela1_latencia.md [C001],literatura,"MNIST, 1 thread; p. 1"
+\hmLitYeBatch,163,163.0,docs/artigo/referencias/tabela1_latencia.md [C001],literatura,p. 1
+\hmLitYePerSample,0.064,0.0638036809815951,derivado: 10.4 s / 163 imagens (tabela1_latencia.md [C001]),estimado,não está no texto do PDF
+\hmLitCheonLatency,"8{,}067.90",8067.9,docs/artigo/referencias/tabela1_latencia.md [C005],literatura,"total do lote; lido em tabela-imagem, p. 10 (img)"
+\hmLitCheonPerSample,15.76,15.76,docs/artigo/referencias/tabela1_latencia.md [C005],literatura,amortizado; p. 2 e p. 10 (exata)
+\hmLitCheonBatch,512,512.0,docs/artigo/referencias/tabela1_latencia.md [C005],literatura,p. 10
+\hmLitChielleLatency,314,314.0,docs/artigo/referencias/tabela1_latencia.md [C087],literatura,"ResNet-20, M = 1; Table 5, p. 13 (img)"
+\hmLitChoiLatency,0.0224,0.0224,docs/artigo/referencias/tabela1_latencia.md [C103],literatura,RTX 5090; p. 1; convertido de ms para s
+\hmLitCaiLatency,118.53,118.53,docs/artigo/referencias/tabela1_latencia.md [C090],literatura,"LAN 3 Gbps, inclui comunicação; Table VI, p. 11"
+\hmLitGarimellaLatency,"2{,}052",2052.0,docs/artigo/referencias/tabela1_latencia.md [C089],literatura,"1809 offline + 243 online; Table 1, p. 6"
+\hmLitGarimellaOffline,"1{,}809",1809.0,docs/artigo/referencias/tabela1_latencia.md [C089],literatura,"Table 1, p. 6"
+\hmLitGarimellaOnline,243,243.0,docs/artigo/referencias/tabela1_latencia.md [C089],literatura,"Table 1, p. 6"
+\hmLitPulidoBatch,1,1.0,docs/artigo/referencias/tabela1_latencia.md [C022],literatura,uma inferência por medição
+\hmLitChielleBatch,1,1.0,docs/artigo/referencias/tabela1_latencia.md [C087],literatura,uma inferência por medição
+\hmLitCaiBatch,1,1.0,docs/artigo/referencias/tabela1_latencia.md [C090],literatura,uma inferência por medição
+\hmLitGarimellaBatch,1,1.0,docs/artigo/referencias/tabela1_latencia.md [C089],literatura,uma inferência por medição
+\hmOursArch,48--256--128--64--1,48--256--128--64--1,"src/models.py:ClinicalMLP(in_dim=48, hidden=(256, 128, 64))",assumido,arquitetura (parâmetro de projeto)
+\hmOursDegree,7,7.0,src/he_inference.py:PARAM_SETS[15].degree,assumido,
+\hmOursLogN,15,15.0,src/he_inference.py:PARAM_SETS[15] (n = 2^15),assumido,
+\hmPfDegThreeNThirteenBuilt,no,no,"data/results/param_feasibility.json:context_construction[n=8192,deg3 depth (13 levels), 24-bit primes].constructed",medido,
+\hmPfDegSevenNThirteenBuilt,no,no,"data/results/param_feasibility.json:context_construction[n=8192,deg7 depth (16 levels), 40-bit primes].constructed",medido,
+\hmPfDegThreeNFourteenBuilt,yes,yes,"data/results/param_feasibility.json:context_construction[n=16384,deg3 depth (13 levels), 24-bit primes].constructed",medido,
+\hmPfDegSevenNFourteenBuilt,no,no,"data/results/param_feasibility.json:context_construction[n=16384,deg7 depth (16 levels), 40-bit primes].constructed",medido,
+\hmPfDegThreeNFifteenBuilt,yes,yes,"data/results/param_feasibility.json:context_construction[n=32768,deg3 depth (13 levels), 24-bit primes].constructed",medido,
+\hmPfDegSevenNFifteenBuilt,yes,yes,"data/results/param_feasibility.json:context_construction[n=32768,deg7 depth (16 levels), 40-bit primes].constructed",medido,
+\hmBudgetThirteen,218,218.0,data/results/param_feasibility.json:context_construction[n=8192].budget_128bit,literatura,tabela de segurança 128 bits do HomomorphicEncryption.org usada pelo SEAL (constante no código)
+\hmBudgetFourteen,438,438.0,data/results/param_feasibility.json:context_construction[n=16384].budget_128bit,literatura,tabela de segurança 128 bits do HomomorphicEncryption.org usada pelo SEAL (constante no código)
+\hmBudgetFifteen,881,881.0,data/results/param_feasibility.json:context_construction[n=32768].budget_128bit,literatura,tabela de segurança 128 bits do HomomorphicEncryption.org usada pelo SEAL (constante no código)
+\hmChainBitsDegThree,344,344.0,data/results/param_feasibility.json:deg3.chain_bits,medido,
+\hmDepthDegThree,11,11.0,data/results/param_feasibility.json:deg3.chain_primes - 2 (primo especial e primo de base),estimado,profundidade multiplicativa disponível = nº de primos − 2; o rótulo '13 levels' do json diverge para o grau 3
+\hmChainBitsDegSeven,760,760.0,data/results/param_feasibility.json:deg7.chain_bits,medido,
+\hmDepthDegSeven,16,16.0,data/results/param_feasibility.json:deg7.chain_primes - 2 (primo especial e primo de base),estimado,profundidade multiplicativa disponível = nº de primos − 2; o rótulo '13 levels' do json diverge para o grau 3
+\hmChainBitsLr,160,160.0,BRUTO/extras/he_logreg.json:ckks.modulus_bits; src/he_logreg.py:COEFF_MOD_BIT_SIZES,assumido,"parâmetro de projeto [60, 40, 60]"
+\hmDepthLr,1,1.0,"src/he_logreg.py:COEFF_MOD_BIT_SIZES [60, 40, 60] (3 primos − 2)",estimado,
+\hmNFourteenFailLayer,3,3.0,data/results/param_feasibility.json:deg7_forward_on_n14.failed_at_hidden_layer,medido,
+\hmNFourteenAuroc,0.712,0.711883054264925,data/results/resultados_finais/tabelas/n14_grau3_replica000_local.json:auroc,medido,"coorte sintética, uma medição (réplica 0), fora do cluster"
+\hmNFourteenAurocClear,0.862,0.8618,data/results/resultados_finais/tabelas/parametros_ckks.csv (texto 'vs 0.8618'),medido,"mesma rede polinomial em claro, coorte sintética"
+\hmMOneGSevenMem,42.9,42.870414540800006,derivados_brutos.csv <- BRUTO/runs_m1/*/manifest.json (cgroup_memory_peak_bytes),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmMOneGThreeMem,47.0,46.98395648,derivados_brutos.csv <- BRUTO/runs_m1/*/manifest.json (cgroup_memory_peak_bytes),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrMem,0.33,0.33277952,derivados_brutos.csv <- BRUTO/extras/he_logreg.json (memory),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmCkksFifteenInputBatch,329.1,329.14923194,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json (input_bytes_per_batch),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrInputBatch,11.3,11.284162,derivados_brutos.csv <- BRUTO/extras/he_logreg.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmCkksFifteenCt,6.86,6.856697,derivados_brutos.csv <- ANTERIOR/runs/*/metrics.json (input_ciphertext_bytes),medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmMOneGThreeMemRose,10,10.0,derivados_brutos.csv <- BRUTO/runs_m1/*/manifest.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmMOneGSevenLatencyOne,324.8,324.84134775161743,derivados_brutos.csv <- BRUTO/runs_m1/*/latency.jsonl,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmMOneGThreeLatencyOne,330.8,330.78626722335815,derivados_brutos.csv <- BRUTO/runs_m1/*/latency.jsonl,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmLrLatencyOne,0.46,0.4618073754757643,data/results/m1_jbhi/m1_summary.json:extras.he_logreg.json.latency_ms_per_batch_mean (ms -> s),medido,
+\hmNFeatures,48,48.0,data/processed/physionet2012_build.json:n_features,medido,
+\hmNStays,"12{,}000",12000.0,data/processed/physionet2012_build.json:n_stays,medido,
+\hmNDeaths,"1{,}707",1707.0,data/processed/physionet2012_build.json:deaths,medido,
+\hmPrevalence,14.2,0.14225,data/processed/physionet2012_build.json:prevalence,medido,
+\hmReluDomain,5,5.0,"src/he_inference.py:RELU_DOMAIN = (-5.0, 5.0)",assumido,domínio de ajuste de Chebyshev
+\hmFigTwoPrevalence,14.6,0.1455026455026455,derivados_brutos.csv <- idem,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmEicuMainN,783,783.0,data/results/m2_externa/eicu_demo/validacao_externa.json:n,medido,
+\hmEicuMainDeaths,92,92.0,data/results/m2_externa/eicu_demo/validacao_externa.json:deaths,medido,
+\hmEicuMainHospitals,180,180.0,data/results/m2_externa/eicu_demo/validacao_externa.json:n_hospitals,medido,
+\hmEicuMainPrevalence,11.7,0.11749680715197956,data/results/m2_externa/eicu_demo/validacao_externa.json:prevalence,medido,
+\hmEicuMainReluAuroc,0.772,0.7716478952998176,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.plaintext.auroc_mean,medido,exploratório (M2)
+\hmEicuMainReluAurocLo,0.722,0.7216196989240544,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.plaintext.auroc_patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainReluAurocHi,0.819,0.8190883171836658,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.plaintext.auroc_patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuMainReluEce,0.053,0.05347284014931205,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.plaintext.recalibrated.ece[0],medido,exploratório (M2); recalibração transportada do PhysioNet
+\hmEicuMainSwapSevenAuroc,0.787,0.7868243880953879,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.relu_swap_poly7_cleartext.auroc_mean,medido,exploratório (M2)
+\hmEicuMainSwapSevenAurocLo,0.738,0.7379898382935883,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.relu_swap_poly7_cleartext.auroc_patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainSwapSevenAurocHi,0.832,0.8318753932548919,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.relu_swap_poly7_cleartext.auroc_patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuMainSwapSevenEce,0.057,0.056657887768592194,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.relu_swap_poly7_cleartext.recalibrated.ece[0],medido,exploratório (M2); recalibração transportada do PhysioNet
+\hmEicuMainMOneGSevenAuroc,0.780,0.7798716416032216,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.aat7.auroc_mean,medido,exploratório (M2)
+\hmEicuMainMOneGSevenAurocLo,0.730,0.7300696061159001,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.aat7.auroc_patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainMOneGSevenAurocHi,0.827,0.8268310341030641,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.aat7.auroc_patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuMainMOneGSevenEce,0.056,0.055671426937496216,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.aat7.recalibrated.ece[0],medido,exploratório (M2); recalibração transportada do PhysioNet
+\hmEicuMainMOneGThreeAuroc,0.782,0.7823868998930347,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.aat3.auroc_mean,medido,exploratório (M2)
+\hmEicuMainMOneGThreeAurocLo,0.732,0.7317027936827535,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.aat3.auroc_patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainMOneGThreeAurocHi,0.829,0.8294047693953313,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.aat3.auroc_patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuMainMOneGThreeEce,0.060,0.060290452053646526,data/results/m2_externa/eicu_demo/validacao_externa.json:methods.aat3.recalibrated.ece[0],medido,exploratório (M2); recalibração transportada do PhysioNet
+\hmEicuMainMOneGSevenMinusRelu,$+$0.008,0.008223746303404056,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[aat7 - plaintext].mean,medido,exploratório (M2)
+\hmEicuMainMOneGSevenMinusReluLo,$-$0.001,-0.001170601837286958,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[aat7 - plaintext].patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainMOneGSevenMinusReluHi,$+$0.018,0.017923338891335888,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[aat7 - plaintext].patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuMainSwapSevenMinusRelu,$+$0.015,0.015176492795570384,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[relu_swap_poly7_cleartext - plaintext].mean,medido,exploratório (M2)
+\hmEicuMainSwapSevenMinusReluLo,$+$0.001,0.001445447681369183,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[relu_swap_poly7_cleartext - plaintext].patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainSwapSevenMinusReluHi,$+$0.030,0.029801170326558882,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[relu_swap_poly7_cleartext - plaintext].patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuMainMOneGSevenMinusSwapSeven,$-$0.007,-0.006952746492166329,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[aat7 - relu_swap_poly7_cleartext].mean,medido,exploratório (M2)
+\hmEicuMainMOneGSevenMinusSwapSevenLo,$-$0.017,-0.01656554772541354,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[aat7 - relu_swap_poly7_cleartext].patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainMOneGSevenMinusSwapSevenHi,$+$0.002,0.0019332410495187299,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[aat7 - relu_swap_poly7_cleartext].patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuMainMOneGThreeMinusRelu,$+$0.011,0.010739004593217149,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[aat3 - plaintext].mean,medido,exploratório (M2)
+\hmEicuMainMOneGThreeMinusReluLo,$-$0.006,-0.006238831561064815,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[aat3 - plaintext].patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainMOneGThreeMinusReluHi,$+$0.029,0.02918199049896188,data/results/m2_externa/eicu_demo/validacao_externa.json:paired[aat3 - plaintext].patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuMainApacheN,660,660.0,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.n,medido,
+\hmEicuMainApacheDeaths,74,74.0,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.deaths,medido,
+\hmEicuMainApacheAuroc,0.790,0.7901946314915598,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.auroc_apache,medido,exploratório (M2)
+\hmEicuMainApacheMOneGSevenSame,0.778,0.7780762844756018,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.auroc_aat7_same_patients,medido,exploratório (M2)
+\hmEicuMainApacheReluSame,0.769,0.7685522553269993,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.auroc_plaintext_same_patients,medido,exploratório (M2)
+\hmEicuMainMOneGSevenMinusApache,$-$0.012,-0.012118347015957931,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.aat7_minus_apache.mean,medido,exploratório (M2)
+\hmEicuMainMOneGSevenMinusApacheLo,$-$0.059,-0.05869373212803251,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.aat7_minus_apache.patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainMOneGSevenMinusApacheHi,$+$0.035,0.03477994419334008,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.aat7_minus_apache.patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuMainReluMinusApache,$-$0.022,-0.02164237616456044,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.plaintext_minus_apache.mean,medido,exploratório (M2)
+\hmEicuMainReluMinusApacheLo,$-$0.069,-0.06945340605110231,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.plaintext_minus_apache.patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuMainReluMinusApacheHi,$+$0.027,0.026618739046213438,data/results/m2_externa/eicu_demo/validacao_externa.json:apache.plaintext_minus_apache.patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensN,"1{,}401",1401.0,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:n,medido,
+\hmEicuSensDeaths,121,121.0,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:deaths,medido,
+\hmEicuSensHospitals,186,186.0,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:n_hospitals,medido,
+\hmEicuSensPrevalence,8.6,0.08636688079942897,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:prevalence,medido,
+\hmEicuSensReluAuroc,0.824,0.8240799328512397,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.plaintext.auroc_mean,medido,exploratório (M2)
+\hmEicuSensReluAurocLo,0.788,0.7877799102530992,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.plaintext.auroc_patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensReluAurocHi,0.858,0.8575537028667355,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.plaintext.auroc_patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensReluEce,0.053,0.05303285021182177,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.plaintext.recalibrated.ece[0],medido,exploratório (M2); recalibração transportada do PhysioNet
+\hmEicuSensSwapSevenAuroc,0.835,0.8346151859504133,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.relu_swap_poly7_cleartext.auroc_mean,medido,exploratório (M2)
+\hmEicuSensSwapSevenAurocLo,0.798,0.7980666967975207,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.relu_swap_poly7_cleartext.auroc_patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensSwapSevenAurocHi,0.868,0.8676251129907026,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.relu_swap_poly7_cleartext.auroc_patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensSwapSevenEce,0.057,0.05726834785622004,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.relu_swap_poly7_cleartext.recalibrated.ece[0],medido,exploratório (M2); recalibração transportada do PhysioNet
+\hmEicuSensMOneGSevenAuroc,0.830,0.830056818181818,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.aat7.auroc_mean,medido,exploratório (M2)
+\hmEicuSensMOneGSevenAurocLo,0.792,0.7924848269628098,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.aat7.auroc_patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensMOneGSevenAurocHi,0.864,0.864136525051653,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.aat7.auroc_patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensMOneGSevenEce,0.056,0.056159816665102315,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.aat7.recalibrated.ece[0],medido,exploratório (M2); recalibração transportada do PhysioNet
+\hmEicuSensMOneGThreeAuroc,0.830,0.8297785382231403,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.aat3.auroc_mean,medido,exploratório (M2)
+\hmEicuSensMOneGThreeAurocLo,0.792,0.7918541935692148,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.aat3.auroc_patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensMOneGThreeAurocHi,0.864,0.8643987603305786,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.aat3.auroc_patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensMOneGThreeEce,0.060,0.06016389438036625,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:methods.aat3.recalibrated.ece[0],medido,exploratório (M2); recalibração transportada do PhysioNet
+\hmEicuSensMOneGSevenMinusRelu,$+$0.006,0.005976885330578496,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[aat7 - plaintext].mean,medido,exploratório (M2)
+\hmEicuSensMOneGSevenMinusReluLo,$-$0.001,-0.001386767174586767,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[aat7 - plaintext].patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensMOneGSevenMinusReluHi,$+$0.014,0.01355220170454534,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[aat7 - plaintext].patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensSwapSevenMinusRelu,$+$0.011,0.010535253099173535,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[relu_swap_poly7_cleartext - plaintext].mean,medido,exploratório (M2)
+\hmEicuSensSwapSevenMinusReluLo,$+$0.000,-0.0003023308367767874,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[relu_swap_poly7_cleartext - plaintext].patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensSwapSevenMinusReluHi,$+$0.021,0.02123821668388414,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[relu_swap_poly7_cleartext - plaintext].patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensMOneGSevenMinusSwapSeven,$-$0.005,-0.00455836776859504,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[aat7 - relu_swap_poly7_cleartext].mean,medido,exploratório (M2)
+\hmEicuSensMOneGSevenMinusSwapSevenLo,$-$0.011,-0.011312451575413265,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[aat7 - relu_swap_poly7_cleartext].patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensMOneGSevenMinusSwapSevenHi,$+$0.002,0.002396484374999919,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[aat7 - relu_swap_poly7_cleartext].patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensMOneGThreeMinusRelu,$+$0.006,0.005698605371900789,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[aat3 - plaintext].mean,medido,exploratório (M2)
+\hmEicuSensMOneGThreeMinusReluLo,$-$0.009,-0.008733067536156913,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[aat3 - plaintext].patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensMOneGThreeMinusReluHi,$+$0.019,0.019374887009297445,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:paired[aat3 - plaintext].patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensApacheN,"1{,}168",1168.0,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.n,medido,
+\hmEicuSensApacheDeaths,100,100.0,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.deaths,medido,
+\hmEicuSensApacheAuroc,0.839,0.8391479400749063,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.auroc_apache,medido,exploratório (M2)
+\hmEicuSensApacheMOneGSevenSame,0.830,0.8304868913857678,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.auroc_aat7_same_patients,medido,exploratório (M2)
+\hmEicuSensApacheReluSame,0.825,0.82462265917603,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.auroc_plaintext_same_patients,medido,exploratório (M2)
+\hmEicuSensMOneGSevenMinusApache,$-$0.009,-0.008661048689138529,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.aat7_minus_apache.mean,medido,exploratório (M2)
+\hmEicuSensMOneGSevenMinusApacheLo,$-$0.044,-0.04354651217228482,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.aat7_minus_apache.patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensMOneGSevenMinusApacheHi,$+$0.024,0.023560838014981256,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.aat7_minus_apache.patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuSensReluMinusApache,$-$0.015,-0.014525280898876392,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.plaintext_minus_apache.mean,medido,exploratório (M2)
+\hmEicuSensReluMinusApacheLo,$-$0.049,-0.04916516853932595,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.plaintext_minus_apache.patient_boot_ci95[0],medido,exploratório (M2)
+\hmEicuSensReluMinusApacheHi,$+$0.019,0.01918862359550565,data/results/m2_externa/eicu_demo_min24h/validacao_externa.json:apache.plaintext_minus_apache.patient_boot_ci95[1],medido,exploratório (M2)
+\hmEicuNBoot,"2{,}000",2000.0,scripts/external_validation_m1.py:N_BOOT,assumido,reamostras estratificadas de pacientes
+\hmEicuMainMicuShare,74,0.7432950191570882,data/processed/eicu_demo_build.json:icu_category_counts.micu / n_stays,medido,em %
+\hmEicuCkksAuroc,0.7799,0.7798700685836532,data/results/m2_apollo/eicu_resumo.json:runs[].auroc_he (média),medido,exploratório (M2)
+\hmEicuCkksAurocLo,0.7767,0.7767024886728179,data/results/m2_apollo/eicu_resumo.json:runs[].auroc_he (IC 95% t),medido,exploratório (M2)
+\hmEicuCkksAurocHi,0.7830,0.7830376484944884,data/results/m2_apollo/eicu_resumo.json:runs[].auroc_he (IC 95% t),medido,exploratório (M2)
+\hmEicuClearAuroc,0.7799,0.7798716416032215,data/results/m2_apollo/eicu_resumo.json:runs[].auroc_clear (média),medido,exploratório (M2)
+\hmEicuCkksAurocErrMax,1.6\times10^{-5},1.5730195683572035e-05,data/results/m2_apollo/eicu_resumo.json:max |auroc_he - auroc_clear|,medido,modo matemático
+\hmEicuCkksProbErrMax,2.4\times10^{-5},2.3518044359627233e-05,data/results/m2_apollo/eicu_resumo.json:max runs[].max_abs_prob_diff,medido,modo matemático
+\hmEicuCkksPass,500.9,500.89168773032725,data/results/m2_apollo/eicu_resumo.json:runs[].wall_s (média),medido,job M2: compare só dentro do job
+\hmSlotsFullBatch,"2{,}400",2400.0,data/results/m2_apollo/slots.json:runs[2400].batch_slots,medido,
+\hmSlotsCapacity,"16{,}384",16384.0,data/results/m2_apollo/slots.json:runs[16384].batch_slots,assumido,capacidade de n = 2^15 (n/2 posições)
+\hmSlotsFullLatency,534.274,534.274396724999,data/results/m2_apollo/slots.json:runs[2400].wall_s,medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmSlotsFullLatencyOne,534.3,534.274396724999,data/results/m2_apollo/slots.json:runs[2400].wall_s,medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job; 1 casa, texto"
+\hmSlotsFullSPerRecord,0.223,0.22261433196874955,data/results/m2_apollo/slots.json:runs[2400].ms_per_real_record (ms -> s),medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmSlotsFullMsPerRecord,222.6,222.61433196874955,data/results/m2_apollo/slots.json:runs[2400].ms_per_real_record,medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmSlotsCapLatency,526.822,526.8224404752254,data/results/m2_apollo/slots.json:runs[16384].wall_s,medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmSlotsCapLatencyOne,526.8,526.8224404752254,data/results/m2_apollo/slots.json:runs[16384].wall_s,medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job; 1 casa, texto"
+\hmSlotsCapSPerSlot,0.032,0.03215468997041171,data/results/m2_apollo/slots.json:runs[16384].ms_per_slot_at_capacity (ms -> s),medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmSlotsCapMsPerSlot,32.2,32.15468997041171,data/results/m2_apollo/slots.json:runs[16384].ms_per_slot_at_capacity,medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmSlotsAuroc,0.8320,0.8320427164056236,"data/results/m2_apollo/slots.json:runs[].auroc_he (réplica 0, CKKS = claro)",medido,
+\hmShallowAuroc,0.8292,0.8291513261996897,data/results/m2_apollo/c030.json:runs[].auroc_he (média),medido,exploratório (M2)
+\hmShallowAurocLo,0.8275,0.8274940470387819,data/results/m2_apollo/c030.json:runs[].auroc_he (IC 95% t),medido,exploratório (M2)
+\hmShallowAurocHi,0.8308,0.8308086053605974,data/results/m2_apollo/c030.json:runs[].auroc_he (IC 95% t),medido,exploratório (M2)
+\hmShallowCkksAurocErrMax,3.3\times10^{-5},3.2757979772757295e-05,data/results/m2_apollo/c030.json:max |auroc_he - auroc_clear|,medido,modo matemático
+\hmShallowCkksProbErrMax,3.1\times10^{-3},0.003133466758867498,data/results/m2_apollo/c030.json:max runs[].max_abs_prob_diff,medido,modo matemático
+\hmShallowLatency,4.096,4.096305726841092,data/results/m2_apollo/c030.json:runs[].wall_s (média; lote de 2.400 registros),medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmShallowLatencyTwo,4.10,4.096305726841092,data/results/m2_apollo/c030.json:runs[].wall_s (média),medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job; 2 casas, texto"
+\hmShallowSPerRecord,0.00171,0.001706794052850455,data/results/m2_apollo/c030.json:runs[].ms_per_real_record (média; ms -> s),medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmShallowMsPerRecord,1.71,1.706794052850455,data/results/m2_apollo/c030.json:runs[].ms_per_real_record (média),medido,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmShallowBatch,"2{,}400",2400.0,data/results/m2_apollo/c030.json:n_test (um lote),medido,
+\hmShallowSlots,"4{,}096",4096.0,data/results/m2_apollo/c030.json:batch_slots,assumido,
+\hmShallowChainBits,184,184.0,data/results/m2_apollo/c030.json:ckks.coeff_mod_bit_sizes (soma),assumido,
+\hmShallowDepth,4,4.0,data/results/m2_apollo/c030.json:ckks.coeff_mod_bit_sizes (primos - 2),estimado,
+\hmShallowMem,1.78,1.775423488,data/results/m2_apollo/c030.json:memory.cgroup_memory_peak_bytes (GB),medido,pico do job na parte C030
+\hmDeepOverShallowLatency,130,130.4283499212863,"data/results/m2_apollo/c030.json:runs[].wall_s x data/results/m2_apollo/slots.json:runs[2400].wall_s (razão, mesmo job, lote de 2.400)",estimado,"job M2 (nó ~1,6x mais lento que na campanha M1): compare só dentro do job"
+\hmShallowDauroc,$-$0.0061,-0.00606649300189851,derivados_brutos.csv <- data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmShallowDaurocLo,$-$0.0090,-0.009000853696014024,derivados_brutos.csv <- data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmShallowDaurocHi,$-$0.0031,-0.0031321323077829954,derivados_brutos.csv <- data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmMOneGSevenMinusShallow,$+$0.0036,0.0036384145707494043,derivados_brutos.csv <- data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmMOneGSevenMinusShallowLo,$+$0.0010,0.00096820772411355,derivados_brutos.csv <- data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmMOneGSevenMinusShallowHi,$+$0.0063,0.006308621417385259,derivados_brutos.csv <- data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmMOneGSevenMinusShallowP,0.013,0.01308896843253211,derivados_brutos.csv <- data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmMOneGSevenMinusShallowSignflipP,0.021,0.021484375,"derivados_brutos.csv <- data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json (permutação exata de sinais, bilateral)",medido,dado bruto fora do git: declarado para o leitor até publicar o pacote (auditoria D1)
+\hmSubgroupMOneGSevenMinusReluMin,$-$0.008,-0.008394090392516785,data/results/m2_icu_tipo/subgrupos_tipo_uti.json:min he_aat7_minus_plaintext[0],medido,exploratório (M2)
+\hmSubgroupMOneGSevenMinusReluMax,$+$0.007,0.006903778216873246,data/results/m2_icu_tipo/subgrupos_tipo_uti.json:max he_aat7_minus_plaintext[0],medido,exploratório (M2)
+\hmLoioNTypes,4,4.0,data/results/m2_icu_tipo/deixa_um_tipo_fora.json (tipos de UTI),medido,
+\hmLoioReluAuroc,0.805,0.8052851144434595,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:média simples de relu[0] nos 4 tipos,medido,exploratório (M2)
+\hmLoioSwapSevenAuroc,0.802,0.8023211782521493,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:média simples de swap7[0] nos 4 tipos,medido,exploratório (M2)
+\hmLoioMOneGSevenAuroc,0.808,0.8079092128989418,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:média simples de aat7[0] nos 4 tipos,medido,exploratório (M2)
+\hmLoioMOneGSevenMinusRelu,$+$0.003,0.002624098455482346,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:média simples de aat7_minus_relu[0] nos 4 tipos,medido,exploratório (M2)
+\hmLoioMOneGSevenMinusReluCountPos,4,4.0,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:nº de tipos com aat7_minus_relu[0] >= 0,medido,exploratório (M2)
+\hmLoioMOneGSevenMinusSwapSeven,$+$0.006,0.005588034646792426,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:média simples de aat7_minus_swap7[0] nos 4 tipos,medido,exploratório (M2)
+\hmLoioMOneGSevenMinusSwapSevenCountPos,4,4.0,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:nº de tipos com aat7_minus_swap7[0] >= 0,medido,exploratório (M2)
+\hmLoioCcuReluAuroc,0.820,0.8200817730004625,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:CCU.relu[0],medido,exploratório (M2)
+\hmLoioCcuMOneGSevenAuroc,0.822,0.8224581021729082,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:CCU.aat7[0],medido,exploratório (M2)
+\hmLoioCsruReluAuroc,0.857,0.8565839472270917,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:CSRU.relu[0],medido,exploratório (M2)
+\hmLoioCsruMOneGSevenAuroc,0.858,0.8577070265924928,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:CSRU.aat7[0],medido,exploratório (M2)
+\hmLoioMicuReluAuroc,0.763,0.7625488619014289,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:MICU.relu[0],medido,exploratório (M2)
+\hmLoioMicuMOneGSevenAuroc,0.766,0.7661292710247731,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:MICU.aat7[0],medido,exploratório (M2)
+\hmLoioSicuReluAuroc,0.782,0.7819258756448548,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:SICU.relu[0],medido,exploratório (M2)
+\hmLoioSicuMOneGSevenAuroc,0.785,0.7853424518055933,data/results/m2_icu_tipo/deixa_um_tipo_fora.json:SICU.aat7[0],medido,exploratório (M2)
+\hmRecoveredSevenShare,76,75.94808126410848,data/results/m1_jbhi/m1_summary.json:paired_auroc[he_aat7 - swap7].diff_mean / -paired_auroc[swap7 - plaintext].diff_mean (em %),estimado,razão de duas médias medidas
+\hmRobNBoot,"2{,}000",2000.0,data/results/m1_jbhi/robustez/robustez_h3.json:n_boot,assumido,
+\hmHThreeMarginSignflipP,0.36,0.359375,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - plaintext].signflip_p_one_sided_vs_margin,medido,
+\hmHThreePatientShareBelow,36,0.355,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - plaintext].patient_boot_share_below_margin (em %),medido,
+\hmHThreeTwolevelShareBelow,42,0.417,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - plaintext].twolevel_boot_share_below_margin (em %),medido,
+\hmRecoveredSevenSignflipP,0.004,0.00390625,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - relu_swap_poly7_cleartext].signflip_p_two_sided_vs_0,medido,
+\hmRecoveredSevenPatientLo,$+$0.0032,0.0031761247025076625,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - relu_swap_poly7_cleartext].patient_boot_ci95[0],medido,
+\hmRecoveredSevenPatientHi,$+$0.0126,0.012639873012979296,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[he_aat7 - relu_swap_poly7_cleartext].patient_boot_ci95[1],medido,
+\hmSwapSevenClearSignflipP,0.002,0.001953125,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[relu_swap_poly7_cleartext - plaintext].signflip_p_two_sided_vs_0,medido,
+\hmSwapSevenClearPatientLo,$-$0.0160,-0.01600564861512076,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[relu_swap_poly7_cleartext - plaintext].patient_boot_ci95[0],medido,
+\hmSwapSevenClearPatientHi,$-$0.0041,-0.004114726278593792,data/results/m1_jbhi/robustez/robustez_h3.json:contrasts[relu_swap_poly7_cleartext - plaintext].patient_boot_ci95[1],medido,
+\hmNbDiffSwapSevenTen,$-$0.0021,-0.0020925925925925947,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,0.1].diff_mean",medido,exploratório
+\hmNbDiffSwapSevenTenLo,$-$0.0033,-0.0033259328245148576,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,0.1].diff_ci95_low",medido,exploratório
+\hmNbDiffSwapSevenTenHi,$-$0.0009,-0.0008592523606703319,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,0.1].diff_ci95_high",medido,exploratório
+\hmNbDiffSwapSevenTwenty,$-$0.0022,-0.002239583333333334,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,0.2].diff_mean",medido,exploratório
+\hmNbDiffSwapSevenTwentyLo,$-$0.0037,-0.003727942518245554,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,0.2].diff_ci95_low",medido,exploratório
+\hmNbDiffSwapSevenTwentyHi,$-$0.0008,-0.0007512241484211141,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,0.2].diff_ci95_high",medido,exploratório
+\hmNbDiffSwapSevenThirty,$-$0.0039,-0.0038630952380952406,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,0.3].diff_mean",medido,exploratório
+\hmNbDiffSwapSevenThirtyLo,$-$0.0056,-0.0056391040921816415,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,0.3].diff_ci95_low",medido,exploratório
+\hmNbDiffSwapSevenThirtyHi,$-$0.0021,-0.0020870863840088396,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,0.3].diff_ci95_high",medido,exploratório
+\hmNbDiffMOneGSevenTen,$-$0.0003,-0.000277777777777781,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[he_aat7 - plaintext,0.1].diff_mean",medido,exploratório
+\hmNbDiffMOneGSevenTenLo,$-$0.0015,-0.0015414944363143592,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[he_aat7 - plaintext,0.1].diff_ci95_low",medido,exploratório
+\hmNbDiffMOneGSevenTenHi,$+$0.0010,0.0009859388807587975,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[he_aat7 - plaintext,0.1].diff_ci95_high",medido,exploratório
+\hmNbDiffMOneGSevenTwenty,$+$0.0006,0.0005729166666666667,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[he_aat7 - plaintext,0.2].diff_mean",medido,exploratório
+\hmNbDiffMOneGSevenTwentyLo,$-$0.0016,-0.0015825543761897414,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[he_aat7 - plaintext,0.2].diff_ci95_low",medido,exploratório
+\hmNbDiffMOneGSevenTwentyHi,$+$0.0027,0.0027283877095230745,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[he_aat7 - plaintext,0.2].diff_ci95_high",medido,exploratório
+\hmNbDiffMOneGSevenThirty,$+$0.0000,-2.380952380952664e-05,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[he_aat7 - plaintext,0.3].diff_mean",medido,exploratório
+\hmNbDiffMOneGSevenThirtyLo,$-$0.0024,-0.0023861959337739464,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[he_aat7 - plaintext,0.3].diff_ci95_low",medido,exploratório
+\hmNbDiffMOneGSevenThirtyHi,$+$0.0023,0.002338576886154893,"data/results/m1_jbhi/avaliacao_clinica/tabelas/net_benefit_diferenca_pareada.csv[he_aat7 - plaintext,0.3].diff_ci95_high",medido,exploratório
+\hmSpecDiffSwapSevenTen,$-$2.9,-0.028508984944147654,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,risco>=0.10,specificity].diff_mean (pontos percentuais)",medido,exploratório
+\hmSpecDiffSwapSevenTenLo,$-$3.6,-0.03600367529323606,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,risco>=0.10,specificity].diff_ci95_low (pontos percentuais)",medido,exploratório
+\hmSpecDiffSwapSevenTenHi,$-$2.1,-0.021014294595059248,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_diferenca_pareada.csv[relu_swap_poly7_cleartext - plaintext,risco>=0.10,specificity].diff_ci95_high (pontos percentuais)",medido,exploratório
+\hmSpecDiffMOneGSevenTen,$-$1.7,-0.016901408450704224,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_diferenca_pareada.csv[he_aat7 - plaintext,risco>=0.10,specificity].diff_mean (pontos percentuais)",medido,exploratório
+\hmSpecDiffMOneGSevenTenLo,$-$2.4,-0.02388810692844153,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_diferenca_pareada.csv[he_aat7 - plaintext,risco>=0.10,specificity].diff_ci95_low (pontos percentuais)",medido,exploratório
+\hmSpecDiffMOneGSevenTenHi,$-$1.0,-0.009914709972966914,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_diferenca_pareada.csv[he_aat7 - plaintext,risco>=0.10,specificity].diff_ci95_high (pontos percentuais)",medido,exploratório
+\hmSensDiffMOneGSevenTen,$+$0.9,0.009384164222873892,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_diferenca_pareada.csv[he_aat7 - plaintext,risco>=0.10,sensitivity].diff_mean (pontos percentuais)",medido,exploratório
+\hmSensDiffMOneGSevenTenLo,$+$0.1,0.0009463914081746117,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_diferenca_pareada.csv[he_aat7 - plaintext,risco>=0.10,sensitivity].diff_ci95_low (pontos percentuais)",medido,exploratório
+\hmSensDiffMOneGSevenTenHi,$+$1.8,0.01782193703757317,"data/results/m1_jbhi/avaliacao_clinica/tabelas/pontos_de_operacao_diferenca_pareada.csv[he_aat7 - plaintext,risco>=0.10,sensitivity].diff_ci95_high (pontos percentuais)",medido,exploratório
+\hmMOneGSevenSlope,0.98,0.9779072446075798,"data/results/m1_jbhi/avaliacao_clinica/tabelas/calibracao_resumo.csv[he_aat7,recalibrated].calibration_slope_mean",medido,
+\hmNbThresholdMid,20,20.0,"scripts/clinical_utility.py:RISK_THRESHOLDS (0.20, em %)",assumido,
+\hmNbThresholdHi,30,30.0,"scripts/clinical_utility.py:RISK_THRESHOLDS (0.30, em %)",assumido,
+\hmSeedFirst,42,42.0,src/experiments/run_m1.py:273 (train_seed = 42 + index),assumido,
+\hmSeedLast,51,51.0,src/experiments/run_m1.py:273 (42 + 9),assumido,
+\hmSplitSeed,42,42.0,src/experiments/run_replications.py:45 (SPLIT_SEED),assumido,
+\hmTestFraction,20,20.0,"src/datagen/preprocessing.py:19 (test_size=0.2, em %)",assumido,
+\hmNTrain,"9{,}600",9600.0,"data/processed/physionet2012_build.json:n_stays x (1 - 0,2)",estimado,divisão estratificada; confere com n_test = 2.400 das execuções
+\hmValFraction,10,10.0,"src/experiments/run_replications.py:51 (VALIDATION_FRACTION, em %)",assumido,
+\hmNVal,960,960.0,"9.600 x 0,10",estimado,
+\hmMissingThreshold,40,40.0,"src/datagen/preprocessing.py:16 (MAX_MISSING_RATE, em %)",assumido,
+\hmNHighMissing,13,13.0,"data/processed/physionet2012_build.json:missing_rate (> 0,40, coorte inteira, como preprocessing.py:25-26)",medido,
+\hmClipBound,1,1.0,"src/datagen/preprocessing.py:48 (clip(-1, 1))",assumido,
+\hmScaleBits,40,40.0,src/he_inference.py:90 (global_scale = 2^40 para n = 2^15),assumido,
+\hmSecurityBits,128,128.0,src/experiments/run_replications.py:46 (LAMBDA_BITS),assumido,
+\hmChainPrimesDegSeven,18,18.0,data/results/param_feasibility.json:deg7.chain_primes,assumido,
+\hmLambdaGrid,10^{-2},10^{-2},"src/experiments/run_m1.py:51 (LAMBDAS = (0, 1e-2))",assumido,modo matemático
+\hmAatLrScratch,5\times10^{-4},5\times10^{-4},src/experiments/run_m1.py:55,assumido,modo matemático
+\hmAatLrFinetune,10^{-4},10^{-4},src/experiments/run_m1.py:56,assumido,modo matemático
+\hmAatWeightDecay,3\times10^{-3},3\times10^{-3},src/experiments/run_m1.py:58,assumido,modo matemático
+\hmDpDelta,10^{-5},10^{-5},src/train_dpsgd.py:24 (delta=1e-5),assumido,modo matemático
+\hmAatEpochsScratch,60,60.0,src/experiments/run_m1.py:55,assumido,
+\hmAatEpochsFinetune,40,40.0,src/experiments/run_m1.py:56,assumido,
+\hmAatBatch,256,256.0,src/experiments/run_m1.py:59,assumido,
+\hmAatPatience,8,8.0,src/experiments/run_m1.py:60,assumido,
+\hmAatGradClip,5,5.0,src/experiments/run_m1.py:61,assumido,
+\hmDpEpsilonTarget,1,1.0,src/train_dpsgd.py:24 (epsilon=1.0),assumido,
+\hmSelSevenScratch,7,7.0,data/results/m1_jbhi/m1_summary.json:aat_selected_configurations.7.scratch/lambda=0.0,medido,
+\hmSelSevenFinetune,3,3.0,data/results/m1_jbhi/m1_summary.json:aat_selected_configurations.7.finetune/lambda=0.0,medido,
+\hmShallowArch,48--16--1,48--16--1,data/results/m2_apollo/c030.json:architecture,assumido,
+\hmSmallLogN,13,13.0,data/results/m2_apollo/c030.json:ckks.poly_modulus_degree = 8192; src/he_logreg.py,assumido,n = 2^13 da rede rasa e da regressão logística
+\hmCpuModel,AMD EPYC 7713,AMD EPYC 7713,data/results/m2_apollo/c030.json:host.cpu_model; manifestos M1,declarado,manifestos fora do git (D1)
+\hmTensealVersion,0.3.18,0.3.18,data/results/m2_apollo/c030.json:host.versions.tenseal,declarado,
+\hmTorchVersion,2.14.1,2.14.1,data/results/m2_apollo/c030.json:host.versions.torch,declarado,
+\hmPythonVersion,3.11.9,3.11.9,data/results/m2_apollo/c030.json:host.versions.python,declarado,
+\hmJobSlowdown,1.6,1.644724110471059,data/results/m2_apollo/slots.json:runs[2400].wall_s / m1_summary.json:per_method.he_aat7.latency_ms_per_batch_mean,estimado,razão de passagens em jobs diferentes; só para justificar a regra de não comparar
+\hmEicuStaysPerHospital,4,4.35,data/processed/eicu_demo_build.json:n_stays / n_hospitals,estimado,
+\hmEicuMissInvasiveBp,76,0.7625,data/processed/eicu_demo_build.json:missing_rate.sysabp_mean (em %),medido,
+\hmEicuMissLactate,70,0.6999,data/processed/eicu_demo_build.json:missing_rate.lactate_mean (em %),medido,
+\hmEicuMissTroponinT,97,0.9668,data/processed/eicu_demo_build.json:missing_rate.tropt_mean (em %),medido,
+\hmPhysioMissInvasiveBp,30,0.3019,data/processed/physionet2012_build.json:missing_rate.sysabp_mean (em %),medido,
+\hmAblationDegree,3,3.0,"src/experiments/run_m1.py:47 (DEGREES = (7, 3))",assumido,
+\hmWindowHours,48,48.0,scripts/build_physionet2012_cohort.py:5 (first 48 h); scripts/build_eicu_demo_cohort.py:54,assumido,
+\hmEicuSensHours,24,24.0,scripts/build_eicu_demo_cohort.py:12 (--min-hours 24),assumido,
+\hmEceBins,10,10.0,src/train_plaintext.py:24 (n_bins=10),assumido,
+\hmSynthSwapSevenDauroc,$+$0.0014,0.0013607050495310301,data/results/resultados_finais/tabelas/testes_estatisticos_pareados.csv[cleartext poly-7 - Plaintext].diferenca_media,medido,
+\hmSynthSwapSevenDaurocLo,$+$0.0010,0.0010201899783953273,data/results/resultados_finais/tabelas/testes_estatisticos_pareados.csv[cleartext poly-7 - Plaintext].ic95_inf,medido,
+\hmSynthSwapSevenDaurocHi,$+$0.0017,0.001701220120666733,data/results/resultados_finais/tabelas/testes_estatisticos_pareados.csv[cleartext poly-7 - Plaintext].ic95_sup,medido,
+\hmWTwoIsoMOneMinusRelu,$-$0.0046,-0.00462948588487132,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[dentro do braco isolado | M1 g7 - ReLU].stats.mean,medido,"pós-revisão, exploratório"
+\hmWTwoIsoMOneMinusReluLo,$-$0.0076,-0.007589667112951445,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[dentro do braco isolado | M1 g7 - ReLU].stats.ci95_t[0],medido,"pós-revisão, exploratório"
+\hmWTwoIsoMOneMinusReluHi,$-$0.0017,-0.001669304656791196,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[dentro do braco isolado | M1 g7 - ReLU].stats.ci95_t[1],medido,"pós-revisão, exploratório"
+\hmWTwoIsoMOneMinusReluP,0.004,0.00390625,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[dentro do braco isolado | M1 g7 - ReLU].stats.p_signflip,medido,"pós-revisão, exploratório"
+\hmWTwoIsoMOneMinusSwap,$+$0.0058,0.005842029627456347,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[dentro do braco isolado | M1 g7 - troca g7].stats.mean,medido,"pós-revisão, exploratório"
+\hmWTwoIsoMOneMinusSwapLo,$+$0.0033,0.0032501870103741745,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[dentro do braco isolado | M1 g7 - troca g7].stats.ci95_t[0],medido,"pós-revisão, exploratório"
+\hmWTwoIsoMOneMinusSwapHi,$+$0.0084,0.00843387224453852,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[dentro do braco isolado | M1 g7 - troca g7].stats.ci95_t[1],medido,"pós-revisão, exploratório"
+\hmWTwoDdMOneMinusRelu,$-$0.0022,-0.0022014074537222263,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[isolado - original (diferenca das diferencas) | M1 g7 - ReLU].stats.mean,medido,"pós-revisão, exploratório"
+\hmWTwoDdMOneMinusReluLo,$-$0.0066,-0.00657409332420765,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[isolado - original (diferenca das diferencas) | M1 g7 - ReLU].stats.ci95_t[0],medido,"pós-revisão, exploratório"
+\hmWTwoDdMOneMinusReluHi,$+$0.0022,0.0021712784167631973,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[isolado - original (diferenca das diferencas) | M1 g7 - ReLU].stats.ci95_t[1],medido,"pós-revisão, exploratório"
+\hmWTwoDdMOneMinusReluP,0.090,0.08984375,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[isolado - original (diferenca das diferencas) | M1 g7 - ReLU].stats.p_signflip,medido,"pós-revisão, exploratório"
+\hmWTwoMaxMethodShift,0.0012,0.0011945268537099651,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[isolado - original (AUROC do metodo)].stats.mean (máximo em módulo),medido,"pós-revisão, exploratório"
+\hmWTwoOutlierSeed,44,44.0,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:seeds[argmax per_seed campanha M1 g7 - ReLU],medido,"pós-revisão, exploratório"
+\hmWTwoOutlierSeedDiff,$+$0.0097,0.009683543672796335,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[campanha | M1 g7 - ReLU].per_seed,medido,"pós-revisão, exploratório"
+\hmWTwoDdWithoutOutlier,$-$0.0003,-0.00027860107917757987,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[isolado - original | M1 g7 - ReLU].leave_one_seed_out_means[semente 44],medido,"pós-revisão, exploratório"
+\hmHThreeLooMin,$-$0.0038,-0.0037741307226963772,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[campanha | M1 g7 - ReLU].leave_one_seed_out_means (mínimo),medido,"pós-revisão, exploratório (pós hoc)"
+\hmHThreeLooMax,$-$0.0013,-0.001300507622085519,data/results/m1_jbhi/pos_revisao/sensibilidade_preproc.json:contrasts[campanha | M1 g7 - ReLU].leave_one_seed_out_means (máximo),medido,"pós-revisão, exploratório (pós hoc)"
+\hmWThreeReluBudgetMinusRef,$-$0.0001,-6.380684755713517e-05,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[ReLU orcamento (selecionada) - ReLU referencia].stats.mean,medido,"pós-revisão, exploratório"
+\hmWThreeReluBudgetMinusRefLo,$-$0.0005,-0.0005278598196677422,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[ReLU orcamento (selecionada) - ReLU referencia].stats.ci95_t[0],medido,"pós-revisão, exploratório"
+\hmWThreeReluBudgetMinusRefHi,$+$0.0004,0.0004002461245534719,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[ReLU orcamento (selecionada) - ReLU referencia].stats.ci95_t[1],medido,"pós-revisão, exploratório"
+\hmWThreeMOneMinusReluBudget,$-$0.0024,-0.0023645564355899706,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[M1 g7 selecionado - ReLU orcamento (selecionada)].stats.mean,medido,"pós-revisão, exploratório"
+\hmWThreeMOneMinusReluBudgetLo,$-$0.0065,-0.006516593766811468,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[M1 g7 selecionado - ReLU orcamento (selecionada)].stats.ci95_t[0],medido,"pós-revisão, exploratório"
+\hmWThreeMOneMinusReluBudgetHi,$+$0.0018,0.0017874808956315266,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[M1 g7 selecionado - ReLU orcamento (selecionada)].stats.ci95_t[1],medido,"pós-revisão, exploratório"
+\hmWThreeMOneScratchMinusReluScratch,$-$0.0025,-0.0025007156906449836,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[M1 g7 scratch - ReLU scratch (lambda na validacao)].stats.mean,medido,"pós-revisão, exploratório"
+\hmWThreeMOneScratchMinusReluScratchLo,$-$0.0038,-0.0038134660092490075,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[M1 g7 scratch - ReLU scratch (lambda na validacao)].stats.ci95_t[0],medido,"pós-revisão, exploratório"
+\hmWThreeMOneScratchMinusReluScratchHi,$-$0.0012,-0.00118796537204096,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[M1 g7 scratch - ReLU scratch (lambda na validacao)].stats.ci95_t[1],medido,"pós-revisão, exploratório"
+\hmWThreeMOneScratchMinusFinetune,$-$0.0004,-0.00038127439935393693,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[M1 g7 scratch - M1 g7 finetune].stats.mean,medido,"pós-revisão, exploratório"
+\hmWThreeMOneScratchMinusFinetuneLo,$-$0.0040,-0.003973440882663204,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[M1 g7 scratch - M1 g7 finetune].stats.ci95_t[0],medido,"pós-revisão, exploratório"
+\hmWThreeMOneScratchMinusFinetuneHi,$+$0.0032,0.00321089208395533,data/results/m1_jbhi/pos_revisao/controle_orcamento.json:contrasts[M1 g7 scratch - M1 g7 finetune].stats.ci95_t[1],medido,"pós-revisão, exploratório"
+\hmLambdaIdenticalRuns,80,80.0,sensibilidade_preproc.json + controle_orcamento.json:lambda_penalty_inactive (contagem de True),medido,"pós-revisão, exploratório"
+\hmEicuMainTreatAllNbTen,0.019,0.019440896835532837,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.treat_all_nb.0.1,medido,"pós-revisão, exploratório"
+\hmEicuMainReluOe,0.71,0.7058042861313978,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.plaintext.point.observed_expected,medido,"pós-revisão, exploratório"
+\hmEicuMainReluOeLo,0.67,0.6670909750830024,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.plaintext.ci95.observed_expected[0],medido,"pós-revisão, exploratório"
+\hmEicuMainReluOeHi,0.75,0.7483156093067428,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.plaintext.ci95.observed_expected[1],medido,"pós-revisão, exploratório"
+\hmEicuMainReluNbTen,0.047,0.047452816801475804,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.plaintext.point.nb_10,medido,"pós-revisão, exploratório"
+\hmEicuMainReluNbTenLo,0.038,0.0382996310486732,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.plaintext.ci95.nb_10[0],medido,"pós-revisão, exploratório"
+\hmEicuMainReluNbTenHi,0.056,0.05623740598836384,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.plaintext.ci95.nb_10[1],medido,"pós-revisão, exploratório"
+\hmEicuMainSwapSevenOe,0.68,0.6794015335151207,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.relu_swap_poly7_cleartext.point.observed_expected,medido,"pós-revisão, exploratório"
+\hmEicuMainSwapSevenOeLo,0.64,0.6404454420635399,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.relu_swap_poly7_cleartext.ci95.observed_expected[0],medido,"pós-revisão, exploratório"
+\hmEicuMainSwapSevenOeHi,0.72,0.7224103426632906,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.relu_swap_poly7_cleartext.ci95.observed_expected[1],medido,"pós-revisão, exploratório"
+\hmEicuMainSwapSevenNbTen,0.051,0.050986235277423006,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.relu_swap_poly7_cleartext.point.nb_10,medido,"pós-revisão, exploratório"
+\hmEicuMainSwapSevenNbTenLo,0.042,0.04242904782176813,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.relu_swap_poly7_cleartext.ci95.nb_10[0],medido,"pós-revisão, exploratório"
+\hmEicuMainSwapSevenNbTenHi,0.059,0.05896232439335887,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.relu_swap_poly7_cleartext.ci95.nb_10[1],medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGSevenOe,0.69,0.6877216174927618,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat7.point.observed_expected,medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGSevenOeLo,0.65,0.6479551784381545,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat7.ci95.observed_expected[0],medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGSevenOeHi,0.73,0.7320468417841457,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat7.ci95.observed_expected[1],medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGSevenNbTen,0.048,0.04827586206896552,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat7.point.nb_10,medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGSevenNbTenLo,0.039,0.039350078047396056,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat7.ci95.nb_10[0],medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGSevenNbTenHi,0.057,0.056819213849865186,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat7.ci95.nb_10[1],medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGThreeOe,0.67,0.6670096164189274,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat3.point.observed_expected,medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGThreeOeLo,0.63,0.6279781967159184,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat3.ci95.observed_expected[0],medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGThreeOeHi,0.71,0.7089871546924155,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat3.ci95.observed_expected[1],medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGThreeNbTen,0.048,0.04848871860366113,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat3.point.nb_10,medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGThreeNbTenLo,0.039,0.03879665105718746,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat3.ci95.nb_10[0],medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGThreeNbTenHi,0.057,0.05740102171136654,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat3.ci95.nb_10[1],medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGSevenCitl,$-$0.53,-0.5299176226364957,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat7.point.calibration_in_the_large,medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGSevenCalSlope,0.92,0.9164045142203365,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat7.point.calibration_slope,medido,"pós-revisão, exploratório"
+\hmEicuMainMOneGSevenMeanRisk,0.171,0.17105192075579842,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.methods.aat7.point.mean_predicted_risk,medido,"pós-revisão, exploratório"
+\hmEicuMainNbDiffMOneRelu,$+$0.001,0.0008230452674897124,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.paired_nb[aat7 - plaintext].nb_10.diff,medido,"pós-revisão, exploratório"
+\hmEicuMainNbDiffMOneReluLo,$-$0.004,-0.003547608911593572,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.paired_nb[aat7 - plaintext].nb_10.ci95[0],medido,"pós-revisão, exploratório"
+\hmEicuMainNbDiffMOneReluHi,$+$0.005,0.005265006385696034,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.paired_nb[aat7 - plaintext].nb_10.ci95[1],medido,"pós-revisão, exploratório"
+\hmEicuSensTreatAllNbTen,$-$0.015,-0.015147910222856692,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.treat_all_nb.0.1,medido,"pós-revisão, exploratório"
+\hmEicuSensReluOe,0.63,0.6257823863847528,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.plaintext.point.observed_expected,medido,"pós-revisão, exploratório"
+\hmEicuSensReluOeLo,0.60,0.5958086938440967,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.plaintext.ci95.observed_expected[0],medido,"pós-revisão, exploratório"
+\hmEicuSensReluOeHi,0.66,0.6581604266157285,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.plaintext.ci95.observed_expected[1],medido,"pós-revisão, exploratório"
+\hmEicuSensReluNbTen,0.033,0.03288127527956221,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.plaintext.point.nb_10,medido,"pós-revisão, exploratório"
+\hmEicuSensReluNbTenLo,0.027,0.02711515584106591,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.plaintext.ci95.nb_10[0],medido,"pós-revisão, exploratório"
+\hmEicuSensReluNbTenHi,0.038,0.03834582441113491,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.plaintext.ci95.nb_10[1],medido,"pós-revisão, exploratório"
+\hmEicuSensSwapSevenOe,0.60,0.6047269192858445,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.relu_swap_poly7_cleartext.point.observed_expected,medido,"pós-revisão, exploratório"
+\hmEicuSensSwapSevenOeLo,0.57,0.5746040244152216,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.relu_swap_poly7_cleartext.ci95.observed_expected[0],medido,"pós-revisão, exploratório"
+\hmEicuSensSwapSevenOeHi,0.64,0.6353919010267035,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.relu_swap_poly7_cleartext.ci95.observed_expected[1],medido,"pós-revisão, exploratório"
+\hmEicuSensSwapSevenNbTen,0.034,0.03360298199698628,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.relu_swap_poly7_cleartext.point.nb_10,medido,"pós-revisão, exploratório"
+\hmEicuSensSwapSevenNbTenLo,0.028,0.0280355301768578,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.relu_swap_poly7_cleartext.ci95.nb_10[0],medido,"pós-revisão, exploratório"
+\hmEicuSensSwapSevenNbTenHi,0.039,0.038529026885557933,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.relu_swap_poly7_cleartext.ci95.nb_10[1],medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGSevenOe,0.61,0.6108287744209084,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat7.point.observed_expected,medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGSevenOeLo,0.58,0.5801630725834441,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat7.ci95.observed_expected[0],medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGSevenOeHi,0.64,0.6435758449085659,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat7.ci95.observed_expected[1],medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGSevenNbTen,0.033,0.03311920057102069,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat7.point.nb_10,medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGSevenNbTenLo,0.027,0.0273764771195178,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat7.ci95.nb_10[0],medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGSevenNbTenHi,0.038,0.038409667697676265,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat7.ci95.nb_10[1],medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGThreeOe,0.59,0.5928724085528481,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat3.point.observed_expected,medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGThreeOeLo,0.56,0.5636168262874447,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat3.ci95.observed_expected[0],medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGThreeOeHi,0.62,0.6236832468059665,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat3.ci95.observed_expected[1],medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGThreeNbTen,0.032,0.032056467602506133,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat3.point.nb_10,medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGThreeNbTenLo,0.026,0.02625049567769054,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat3.ci95.nb_10[0],medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGThreeNbTenHi,0.038,0.03754461099214846,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat3.ci95.nb_10[1],medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGSevenCitl,$-$0.67,-0.6685882032802837,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat7.point.calibration_in_the_large,medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGSevenCalSlope,1.08,1.08019870923303,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat7.point.calibration_slope,medido,"pós-revisão, exploratório"
+\hmEicuSensMOneGSevenMeanRisk,0.142,0.14155505417631714,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.methods.aat7.point.mean_predicted_risk,medido,"pós-revisão, exploratório"
+\hmEicuSensNbDiffMOneRelu,$+$0.000,0.0002379252914584823,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.paired_nb[aat7 - plaintext].nb_10.diff,medido,"pós-revisão, exploratório"
+\hmEicuSensNbDiffMOneReluLo,$-$0.002,-0.002300341026251086,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.paired_nb[aat7 - plaintext].nb_10.ci95[0],medido,"pós-revisão, exploratório"
+\hmEicuSensNbDiffMOneReluHi,$+$0.003,0.002958402728209996,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo_min24h.paired_nb[aat7 - plaintext].nb_10.ci95[1],medido,"pós-revisão, exploratório"
+\hmEicuMainPrevalenceThree,0.117,0.11749680715197956,data/results/m2_externa/calibracao_externa/calibracao_externa.json:cohorts.eicu_demo.prevalence,medido,"3 casas, para comparar com o risco médio"
+\hmEicuOeMin,0.59,0.5928724085528481,data/results/m2_externa/calibracao_externa/calibracao_externa.json:min observed_expected (todos os modelos e coortes),medido,"pós-revisão, exploratório"
+\hmEicuOeMax,0.71,0.7058042861313978,data/results/m2_externa/calibracao_externa/calibracao_externa.json:max observed_expected (todos os modelos e coortes),medido,"pós-revisão, exploratório"
+\hmNInnerTrain,"8{,}640",8640.0,9.600 - 960 (treino interno de cada semente; README pos_revisao),estimado,
+\hmResidualLo,0.002,0.002428363283147106,"mín |M1 g7 - ReLU| entre campanha (H3), W2 isolado e W3 scratch pareado",estimado,"pós-revisão, exploratório"
+\hmResidualHi,0.005,0.00462948588487132,"máx |M1 g7 - ReLU| entre campanha (H3), W2 isolado e W3 scratch pareado",estimado,"pós-revisão, exploratório"
+\hmNbOddsTen,9,9.0,"estimado: (1 - t)/t com t = 0,10 (avaliações desnecessárias aceitas por óbito identificado)",estimado,
+\hmNbOddsThirty,2.3,2.3333333333333335,"estimado: (1 - t)/t com t = 0,30",estimado,
+\hmSapsHours,24,24.0,"docs/artigo/referencias/citacoes.md [E03, fontes primárias]: 'first 24 h after ICU admission'",literatura,
+\hmEicuCkksMeanAurocDiff,1.6\times10^{-6},1.5730195683572034e-06,data/results/m2_apollo/eicu_resumo.json:|média(auroc_he - auroc_clear)|,medido,modo matemático

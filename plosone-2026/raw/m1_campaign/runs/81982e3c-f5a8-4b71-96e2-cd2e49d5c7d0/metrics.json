@@ -1,0 +1,32 @@
+{
+ "accuracy": 0.8704166666666666,
+ "auroc": 0.8334826432556304,
+ "ece": 0.27639587249783815,
+ "evidence_eligible": true,
+ "is_he": false,
+ "is_plaintext": false,
+ "lambda_bits": 128,
+ "machine_id": "[redacted]",
+ "method": "aat7_cleartext",
+ "polynomial_degree": 7,
+ "replica_id": "replica-007",
+ "selection": {
+  "best_epoch": 42,
+  "epochs_run": 51,
+  "init": "scratch",
+  "lambda": 0.0,
+  "lr": 0.0005,
+  "max_epochs": 60,
+  "rule": "best validation AUROC, in-domain",
+  "status": "ok",
+  "train_wall_s": 10.738879729062319,
+  "val_auroc": 0.8317265478798413,
+  "val_in_domain": true,
+  "val_max_abs_preactivation": 2.5824178573782306
+ },
+ "split_seed": 42,
+ "test_max_abs_preactivation": 3.0324003620361792,
+ "threshold": 0.92,
+ "threshold_source": "validation",
+ "train_seed": 49
+}

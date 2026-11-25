@@ -1,0 +1,717 @@
+{
+ "method": "he_logreg",
+ "evidence_eligible": true,
+ "ckks": {
+  "poly_modulus_degree": 8192,
+  "coeff_mod_bit_sizes": [
+   60,
+   40,
+   60
+  ],
+  "modulus_bits": 160,
+  "modulus_budget_128": 218,
+  "global_scale_bits": 40,
+  "lambda_bits": 128,
+  "keygen_ms": 160.86746752262115,
+  "public_context_bytes": 1091355,
+  "has_relin_keys": true,
+  "has_galois_keys": false
+ },
+ "model": {
+  "type": "LogisticRegression(lbfgs, C=1.0)",
+  "n_features": 48,
+  "split_seed": 42,
+  "validation_fraction": 0.1
+ },
+ "n_test": 2400,
+ "batch_size": 512,
+ "repeats": 10,
+ "auroc_he": 0.8168529836110402,
+ "auroc_cleartext": 0.8168529836110402,
+ "auroc_ckks_error": 0.0,
+ "auroc_spread_across_repeats": 0.0,
+ "max_abs_logit_error": 6.190104926417916e-07,
+ "threshold": 0.56,
+ "threshold_source": "validation",
+ "accuracy_he": 0.8666666666666667,
+ "ece_he": 0.017742848609762038,
+ "latency_ms_per_batch_mean": 461.8073754757643,
+ "latency_ms_per_real_record_mean": 0.9620986989078423,
+ "encrypt_ms_per_batch_mean": 384.9614963680506,
+ "evaluate_ms_per_batch_mean": 74.86936502158642,
+ "decrypt_ms_per_batch_mean": 1.9765140861272812,
+ "plain_latency_ms_per_batch_mean": 0.22045642137527466,
+ "latency_ratio_vs_plaintext_mean": 2698.2415115879458,
+ "input_bytes_per_batch": 11284162,
+ "output_bytes_per_batch": 131217,
+ "hepi_default_weights": 0.8462841026703045,
+ "repetitions": [
+  {
+   "repeat": 0,
+   "plain_latency_ms_per_batch": 0.42242631316185,
+   "he_latency_ms_per_batch": 843.6694428324699,
+   "he_latency_ms_per_real_record": 1.7576446725676458,
+   "latency_ratio_vs_plaintext": 1997.1990772014794,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 587.9181884229183,
+     "evaluate_ms": 131.9757215678692,
+     "decrypt_ms": 17.32613518834114,
+     "total_ms": 737.2200451791286,
+     "input_bytes": 11284162,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.845255434513092
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 1022.8665545582771,
+     "evaluate_ms": 90.26133269071579,
+     "decrypt_ms": 2.1471381187438965,
+     "total_ms": 1115.2750253677368,
+     "input_bytes": 11284042,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.268386781215668
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 552.4005182087421,
+     "evaluate_ms": 192.90178269147873,
+     "decrypt_ms": 1.7540119588375092,
+     "total_ms": 747.0563128590584,
+     "input_bytes": 11283605,
+     "output_bytes": 131217,
+     "audit_commit_ms": 13.65768164396286
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 651.4404155313969,
+     "evaluate_ms": 189.71498310565948,
+     "decrypt_ms": 2.384372055530548,
+     "total_ms": 843.5397706925869,
+     "input_bytes": 11284125,
+     "output_bytes": 131217,
+     "audit_commit_ms": 27.058575302362442
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 632.7599175274372,
+     "evaluate_ms": 140.51011577248573,
+     "decrypt_ms": 1.9860267639160156,
+     "total_ms": 775.256060063839,
+     "input_bytes": 11282808,
+     "output_bytes": 131217,
+     "audit_commit_ms": 21.542977541685104
+    }
+   ]
+  },
+  {
+   "repeat": 1,
+   "plain_latency_ms_per_batch": 0.5194805562496185,
+   "he_latency_ms_per_batch": 551.3220906257629,
+   "he_latency_ms_per_real_record": 1.1485876888036728,
+   "latency_ratio_vs_plaintext": 1061.2949493355898,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 749.7647814452648,
+     "evaluate_ms": 127.62941792607307,
+     "decrypt_ms": 2.8578266501426697,
+     "total_ms": 880.2520260214806,
+     "input_bytes": 11284214,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.947587132453918
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 327.3775465786457,
+     "evaluate_ms": 56.35777488350868,
+     "decrypt_ms": 1.244131475687027,
+     "total_ms": 384.9794529378414,
+     "input_bytes": 11283747,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.011354625225067
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 470.20240128040314,
+     "evaluate_ms": 106.50892928242683,
+     "decrypt_ms": 1.0956749320030212,
+     "total_ms": 577.807005494833,
+     "input_bytes": 11283740,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.672668159008026
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 370.57963013648987,
+     "evaluate_ms": 85.52977815270424,
+     "decrypt_ms": 1.010805368423462,
+     "total_ms": 457.12021365761757,
+     "input_bytes": 11284013,
+     "output_bytes": 131217,
+     "audit_commit_ms": 9.363655000925064
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 381.48152083158493,
+     "evaluate_ms": 73.32390919327736,
+     "decrypt_ms": 1.6463249921798706,
+     "total_ms": 456.45175501704216,
+     "input_bytes": 11282825,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.041000485420227
+    }
+   ]
+  },
+  {
+   "repeat": 2,
+   "plain_latency_ms_per_batch": 0.19817575812339783,
+   "he_latency_ms_per_batch": 426.58922001719475,
+   "he_latency_ms_per_real_record": 0.888727541702489,
+   "latency_ratio_vs_plaintext": 2152.580235124273,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 372.20774963498116,
+     "evaluate_ms": 50.055935978889465,
+     "decrypt_ms": 1.2280121445655823,
+     "total_ms": 423.4916977584362,
+     "input_bytes": 11284031,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.61736249923706
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 327.63490453362465,
+     "evaluate_ms": 52.65256017446518,
+     "decrypt_ms": 1.1715777218341827,
+     "total_ms": 381.459042429924,
+     "input_bytes": 11283208,
+     "output_bytes": 131217,
+     "audit_commit_ms": 15.118859708309174
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 382.6630972325802,
+     "evaluate_ms": 68.87540966272354,
+     "decrypt_ms": 2.230517566204071,
+     "total_ms": 453.7690244615078,
+     "input_bytes": 11284030,
+     "output_bytes": 131217,
+     "audit_commit_ms": 14.06371220946312
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 356.6705174744129,
+     "evaluate_ms": 69.41712647676468,
+     "decrypt_ms": 2.2577717900276184,
+     "total_ms": 428.3454157412052,
+     "input_bytes": 11282869,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.57656142115593
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 357.65479505062103,
+     "evaluate_ms": 85.03006771206856,
+     "decrypt_ms": 3.1960569322109222,
+     "total_ms": 445.8809196949005,
+     "input_bytes": 11283649,
+     "output_bytes": 131217,
+     "audit_commit_ms": 13.964440673589706
+    }
+   ]
+  },
+  {
+   "repeat": 3,
+   "plain_latency_ms_per_batch": 0.13096779584884644,
+   "he_latency_ms_per_batch": 435.90624555945396,
+   "he_latency_ms_per_real_record": 0.9081380115821958,
+   "latency_ratio_vs_plaintext": 3328.3468102536094,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 373.0502761900425,
+     "evaluate_ms": 66.70813634991646,
+     "decrypt_ms": 0.9870119392871857,
+     "total_ms": 440.74542447924614,
+     "input_bytes": 11283834,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.544043362140656
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 322.98753038048744,
+     "evaluate_ms": 66.06433540582657,
+     "decrypt_ms": 1.911897212266922,
+     "total_ms": 390.96376299858093,
+     "input_bytes": 11282885,
+     "output_bytes": 131217,
+     "audit_commit_ms": 14.319311827421188
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 378.97586822509766,
+     "evaluate_ms": 85.69537475705147,
+     "decrypt_ms": 1.9875802099704742,
+     "total_ms": 466.6588231921196,
+     "input_bytes": 11283946,
+     "output_bytes": 131217,
+     "audit_commit_ms": 13.024132698774338
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 384.17600467801094,
+     "evaluate_ms": 65.31158089637756,
+     "decrypt_ms": 1.8662437796592712,
+     "total_ms": 451.3538293540478,
+     "input_bytes": 11284240,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.882255017757416
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 364.609207957983,
+     "evaluate_ms": 63.74688819050789,
+     "decrypt_ms": 1.4532916247844696,
+     "total_ms": 429.8093877732754,
+     "input_bytes": 11282371,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.75662875175476
+    }
+   ]
+  },
+  {
+   "repeat": 4,
+   "plain_latency_ms_per_batch": 0.0937044620513916,
+   "he_latency_ms_per_batch": 407.34890550374985,
+   "he_latency_ms_per_real_record": 0.8486435531328121,
+   "latency_ratio_vs_plaintext": 4347.1665765536545,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 316.0201720893383,
+     "evaluate_ms": 68.15444678068161,
+     "decrypt_ms": 2.2370032966136932,
+     "total_ms": 386.4116221666336,
+     "input_bytes": 11283035,
+     "output_bytes": 131217,
+     "audit_commit_ms": 13.310138136148453
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 357.0755869150162,
+     "evaluate_ms": 67.87700578570366,
+     "decrypt_ms": 1.713588833808899,
+     "total_ms": 426.66618153452873,
+     "input_bytes": 11282849,
+     "output_bytes": 131217,
+     "audit_commit_ms": 19.45742964744568
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 388.1783150136471,
+     "evaluate_ms": 61.17802485823631,
+     "decrypt_ms": 1.784108579158783,
+     "total_ms": 451.1404484510422,
+     "input_bytes": 11283559,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.849397957324982
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 343.9355306327343,
+     "evaluate_ms": 68.41452047228813,
+     "decrypt_ms": 1.5838555991649628,
+     "total_ms": 413.9339067041874,
+     "input_bytes": 11283546,
+     "output_bytes": 131217,
+     "audit_commit_ms": 10.74729859828949
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 300.5572222173214,
+     "evaluate_ms": 56.83284252882004,
+     "decrypt_ms": 1.2023039162158966,
+     "total_ms": 358.59236866235733,
+     "input_bytes": 11283682,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.126617133617401
+    }
+   ]
+  },
+  {
+   "repeat": 5,
+   "plain_latency_ms_per_batch": 0.1363508403301239,
+   "he_latency_ms_per_batch": 384.36844646930695,
+   "he_latency_ms_per_real_record": 0.8007675968110561,
+   "latency_ratio_vs_plaintext": 2818.9664657636044,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 316.6416212916374,
+     "evaluate_ms": 56.5972626209259,
+     "decrypt_ms": 1.2461096048355103,
+     "total_ms": 374.48499351739883,
+     "input_bytes": 11282866,
+     "output_bytes": 131217,
+     "audit_commit_ms": 13.30585777759552
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 350.2132557332516,
+     "evaluate_ms": 64.19993564486504,
+     "decrypt_ms": 1.4420337975025177,
+     "total_ms": 415.8552251756191,
+     "input_bytes": 11283441,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.165700852870941
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 299.79779198765755,
+     "evaluate_ms": 53.725045174360275,
+     "decrypt_ms": 0.9680688381195068,
+     "total_ms": 354.49090600013733,
+     "input_bytes": 11282691,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.700611561536789
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 325.6281055510044,
+     "evaluate_ms": 65.66396728157997,
+     "decrypt_ms": 1.4308728277683258,
+     "total_ms": 392.7229456603527,
+     "input_bytes": 11283202,
+     "output_bytes": 131217,
+     "audit_commit_ms": 9.35109332203865
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 313.04171681404114,
+     "evaluate_ms": 69.36988234519958,
+     "decrypt_ms": 1.8765628337860107,
+     "total_ms": 384.28816199302673,
+     "input_bytes": 11283332,
+     "output_bytes": 131217,
+     "audit_commit_ms": 14.280427247285843
+    }
+   ]
+  },
+  {
+   "repeat": 6,
+   "plain_latency_ms_per_batch": 0.33287182450294495,
+   "he_latency_ms_per_batch": 404.40258607268333,
+   "he_latency_ms_per_real_record": 0.8425053876514236,
+   "latency_ratio_vs_plaintext": 1214.8898053373862,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 416.1791205406189,
+     "evaluate_ms": 82.26247876882553,
+     "decrypt_ms": 1.7832890152931213,
+     "total_ms": 500.22488832473755,
+     "input_bytes": 11283106,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.744113802909851
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 340.44642373919487,
+     "evaluate_ms": 63.02768737077713,
+     "decrypt_ms": 1.2742355465888977,
+     "total_ms": 404.7483466565609,
+     "input_bytes": 11283721,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.084677815437317
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 326.01361721754074,
+     "evaluate_ms": 55.868905037641525,
+     "decrypt_ms": 0.9750090539455414,
+     "total_ms": 382.8575313091278,
+     "input_bytes": 11283322,
+     "output_bytes": 131217,
+     "audit_commit_ms": 10.08741557598114
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 309.48110669851303,
+     "evaluate_ms": 55.87635934352875,
+     "decrypt_ms": 1.2235529720783234,
+     "total_ms": 366.5810190141201,
+     "input_bytes": 11283616,
+     "output_bytes": 131217,
+     "audit_commit_ms": 9.827062487602234
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 313.0370229482651,
+     "evaluate_ms": 53.53071168065071,
+     "decrypt_ms": 1.0334104299545288,
+     "total_ms": 367.6011450588703,
+     "input_bytes": 11283907,
+     "output_bytes": 131217,
+     "audit_commit_ms": 9.58540290594101
+    }
+   ]
+  },
+  {
+   "repeat": 7,
+   "plain_latency_ms_per_batch": 0.10139420628547668,
+   "he_latency_ms_per_batch": 381.373081356287,
+   "he_latency_ms_per_real_record": 0.7945272528255979,
+   "latency_ratio_vs_plaintext": 3761.2906627280677,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 302.9477521777153,
+     "evaluate_ms": 62.133755534887314,
+     "decrypt_ms": 1.377250999212265,
+     "total_ms": 366.4587587118149,
+     "input_bytes": 11283954,
+     "output_bytes": 131217,
+     "audit_commit_ms": 10.480791330337524
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 368.4724010527134,
+     "evaluate_ms": 57.86527693271637,
+     "decrypt_ms": 2.008982002735138,
+     "total_ms": 428.3466599881649,
+     "input_bytes": 11283478,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.831939220428467
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 309.60453674197197,
+     "evaluate_ms": 57.55710229277611,
+     "decrypt_ms": 2.5555863976478577,
+     "total_ms": 369.71722543239594,
+     "input_bytes": 11282594,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.144135147333145
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 314.6381713449955,
+     "evaluate_ms": 57.877663522958755,
+     "decrypt_ms": 1.4500878751277924,
+     "total_ms": 373.96592274308205,
+     "input_bytes": 11283843,
+     "output_bytes": 131217,
+     "audit_commit_ms": 13.807598501443863
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 308.73867124319077,
+     "evaluate_ms": 58.47939848899841,
+     "decrypt_ms": 1.1587701737880707,
+     "total_ms": 368.37683990597725,
+     "input_bytes": 11284551,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.84988597035408
+    }
+   ]
+  },
+  {
+   "repeat": 8,
+   "plain_latency_ms_per_batch": 0.17098784446716309,
+   "he_latency_ms_per_batch": 386.07482984662056,
+   "he_latency_ms_per_real_record": 0.8043225621804595,
+   "latency_ratio_vs_plaintext": 2257.908046327605,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 325.82714036107063,
+     "evaluate_ms": 62.270138412714005,
+     "decrypt_ms": 1.7656274139881134,
+     "total_ms": 389.86290618777275,
+     "input_bytes": 11283480,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.01067864894867
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 316.1754719913006,
+     "evaluate_ms": 62.57794052362442,
+     "decrypt_ms": 1.390162855386734,
+     "total_ms": 380.14357537031174,
+     "input_bytes": 11283566,
+     "output_bytes": 131217,
+     "audit_commit_ms": 10.197564959526062
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 310.9951838850975,
+     "evaluate_ms": 56.74395710229874,
+     "decrypt_ms": 1.0518953204154968,
+     "total_ms": 368.79103630781174,
+     "input_bytes": 11283467,
+     "output_bytes": 131217,
+     "audit_commit_ms": 11.027995496988297
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 329.45602014660835,
+     "evaluate_ms": 67.79558584094048,
+     "decrypt_ms": 1.7275325953960419,
+     "total_ms": 398.97913858294487,
+     "input_bytes": 11283897,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.125525623559952
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 331.2578424811363,
+     "evaluate_ms": 59.45732444524765,
+     "decrypt_ms": 1.8823258578777313,
+     "total_ms": 392.5974927842617,
+     "input_bytes": 11283330,
+     "output_bytes": 131217,
+     "audit_commit_ms": 9.44872573018074
+    }
+   ]
+  },
+  {
+   "repeat": 9,
+   "plain_latency_ms_per_batch": 0.0982046127319336,
+   "he_latency_ms_per_batch": 397.01890647411346,
+   "he_latency_ms_per_real_record": 0.8271227218210697,
+   "latency_ratio_vs_plaintext": 4042.772487254188,
+   "batches": [
+    {
+     "batch_start": 0,
+     "batch_records": 512,
+     "encrypt_ms": 307.3415830731392,
+     "evaluate_ms": 58.39843302965164,
+     "decrypt_ms": 1.6677044332027435,
+     "total_ms": 367.4077205359936,
+     "input_bytes": 11283331,
+     "output_bytes": 131217,
+     "audit_commit_ms": 10.960288345813751
+    },
+    {
+     "batch_start": 512,
+     "batch_records": 512,
+     "encrypt_ms": 319.8152408003807,
+     "evaluate_ms": 67.07919389009476,
+     "decrypt_ms": 1.4978647232055664,
+     "total_ms": 388.39229941368103,
+     "input_bytes": 11283848,
+     "output_bytes": 131217,
+     "audit_commit_ms": 13.204075396060944
+    },
+    {
+     "batch_start": 1024,
+     "batch_records": 512,
+     "encrypt_ms": 332.891259342432,
+     "evaluate_ms": 66.538006067276,
+     "decrypt_ms": 1.7733387649059296,
+     "total_ms": 401.20260417461395,
+     "input_bytes": 11284096,
+     "output_bytes": 131217,
+     "audit_commit_ms": 13.113018125295639
+    },
+    {
+     "batch_start": 1536,
+     "batch_records": 512,
+     "encrypt_ms": 341.482013463974,
+     "evaluate_ms": 64.91169333457947,
+     "decrypt_ms": 2.0039305090904236,
+     "total_ms": 408.3976373076439,
+     "input_bytes": 11283470,
+     "output_bytes": 131217,
+     "audit_commit_ms": 12.381546199321747
+    },
+    {
+     "batch_start": 2048,
+     "batch_records": 352,
+     "encrypt_ms": 344.76349502801895,
+     "evaluate_ms": 72.93254509568214,
+     "decrypt_ms": 1.9982308149337769,
+     "total_ms": 419.6942709386349,
+     "input_bytes": 11284092,
+     "output_bytes": 131217,
+     "audit_commit_ms": 13.32925260066986
+    }
+   ]
+  }
+ ],
+ "host": {
+  "hostname": "[redacted]",
+  "machine": "x86_64",
+  "cpu_model": "AMD EPYC 7713 64-Core Processor",
+  "cpus_usable": 1,
+  "slurm_job_id": "205057",
+  "slurm_cpus_per_task": "1",
+  "platform_tag": "cenapad-apollo-cpuq"
+ },
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.14.1+cpu",
+  "tenseal": "0.3.18",
+  "numpy": "2.4.6",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.17.1",
+  "pandas": "3.0.6"
+ },
+ "memory": {
+  "process_tree_pss_peak_bytes": null,
+  "cgroup_memory_peak_bytes": 332779520,
+  "max_rss_self_bytes": 437190656,
+  "max_rss_largest_child_bytes": 0
+ },
+ "audit_entries": 50,
+ "audit_chain_verified": true,
+ "audit_commit_ms_mean": 12.696254327893257
+}

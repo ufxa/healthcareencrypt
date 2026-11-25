@@ -1,0 +1,32 @@
+\begin{table}[!t]
+\centering
+\caption{Published Encrypted-Inference Latency and Ours}
+\label{tab:latency}
+\footnotesize
+\begin{tabularx}{\linewidth}{l >{\raggedright\arraybackslash\hsize=1.15\hsize}X >{\raggedright\arraybackslash\hsize=0.85\hsize}X c c c}
+\toprule
+Ref. & Library; model & Hardware & $B$ & Run (s) & Sample (s) \\
+\midrule
+\multicolumn{6}{l}{\textit{Non-interactive CKKS, CPU}} \\
+\cite{haq2025privacy} & TenSEAL; MLP, $x^2$ & Colab (A100)\textsuperscript{a} & \hmLitHaqBatch{} & \hmLitHaqLatency{} & \hmLitHaqPerSample{}\textsuperscript{d} \\
+\cite{pulidogaytan2024self} & TenSEAL; CNN, trained poly. & Xeon E5 & \hmLitPulidoBatch{} & \hmLitPulidoLatency{} & \hmLitPulidoLatency{} \\
+\cite{ye2025htcnn} & SEAL; CNN, $x^2$ & Core i5, 1 thread & \hmLitYeBatch{} & \hmLitYeLatency{} & \hmLitYePerSample{}\textsuperscript{d} \\
+\cite{cheon2024batch} & HEaaN; ResNet-20 & 2$\times$Xeon, 40 thr. & \hmLitCheonBatch{} & \hmLitCheonLatency{} & \hmLitCheonPerSample{} \\
+\cite{chielle2026paper} & SEAL; ResNet-20 & 2$\times$EPYC & \hmLitChielleBatch{} & \hmLitChielleLatency{} & \hmLitChielleLatency{} \\
+\midrule
+\multicolumn{6}{l}{\textit{Non-interactive CKKS, GPU}} \\
+\cite{choi2026five} & Cheddar; CNN, $x^2$ & RTX 5090 & n.r. & \hmLitChoiLatency{} & n.r. \\
+\midrule
+\multicolumn{6}{l}{\textit{Interactive hybrid protocols (HE + MPC)}} \\
+\cite{cai2026zero} & SEAL + SCI; StriaNet & AMD 3995, LAN & \hmLitCaiBatch{} & \hmLitCaiLatency{} & \hmLitCaiLatency{} \\
+\cite{garimella2023characterizing} & SEAL + MPC; ResNet-18 & EPYC 7502 & \hmLitGarimellaBatch{} & \hmLitGarimellaLatency{}\textsuperscript{b} & \hmLitGarimellaLatency{} \\
+\midrule
+\multicolumn{6}{l}{\textit{This work (measured; TenSEAL, EPYC 7713, \hmOursWorkers{} workers)}} \\
+\textbf{Ours} & MLP, deg.~\hmOursDegree{} & Job 1\textsuperscript{e} & \hmOursBatch{} & \hmMOneGSevenLatency{} & \hmOursSPerRecord{}\textsuperscript{c} \\
+\textbf{Ours} & MLP, deg.~\hmOursDegree{} & Job 2\textsuperscript{e} & \hmSlotsFullBatch{} & \hmSlotsFullLatency{} & \hmSlotsFullSPerRecord{} \\
+\textbf{Ours} & MLP, deg.~\hmOursDegree{} & Job 2\textsuperscript{e} & \hmSlotsCapacity{}\textsuperscript{f} & \hmSlotsCapLatency{} & \hmSlotsCapSPerSlot{}\textsuperscript{f} \\
+\textbf{Ours} & MLP, $x^2$\textsuperscript{g} & Job 2\textsuperscript{e} & \hmShallowBatch{} & \hmShallowLatency{} & \hmShallowSPerRecord{} \\
+\bottomrule
+\end{tabularx}
+\tablenota{Literature rows: published values, measured by the authors on their own hardware and not re-executed by us; they give order of magnitude only. $B$: samples per measured run; Sample: latency amortized over $B$. MPC: secret sharing, garbled circuits and oblivious transfer. \textsuperscript{a}Host as reported by the authors; core count not reported. \textsuperscript{b}\hmLitGarimellaOffline{}~s offline plus \hmLitGarimellaOnline{}~s online, including communication. \textsuperscript{c}Per real record over the \hmNTestPatients{} test records (last batch padded); mean of \hmNReplicas{} replicas, encryption to decryption. \textsuperscript{d}Derived by us (latency$/B$). \textsuperscript{e}Job 1: campaign of the first row (mean of \hmNReplicas{} replicas); Job 2: a later job whose passes were slower (node load), one pass of one degree-7 network or mean of \hmNReplicas{} shallow seeds. Compare latencies only within a job. \textsuperscript{f}Full slot capacity of $n=2^{15}$ holding the \hmNTestPatients{} test records; latency per slot. \textsuperscript{g}Shallow 48--16--1 network inspired by \cite{haq2025privacy} (not a reproduction), $n=2^{13}$, all records in one batch of \hmShallowSlots{} slots. n.r.: not reported.}
+\end{table}

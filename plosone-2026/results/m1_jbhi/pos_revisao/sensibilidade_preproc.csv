@@ -1,0 +1,28 @@
+grupo,contraste,n,media,dp,ic95_t_inf,ic95_t_sup,p_permutacao_sinais,n_pos,n_neg,media_sem_1_semente_min,media_sem_1_semente_max
+dentro do braco campanha,M1 g7 - ReLU,10,-0.002428,0.005667,-0.006482,0.001626,0.2129,2,8,-0.003774,-0.001301
+dentro do braco campanha,troca g7 - ReLU,10,-0.010095,0.002001,-0.011527,-0.008664,0.0020,0,10,-0.010646,-0.009868
+dentro do braco campanha,M1 g7 - troca g7,10,0.007667,0.004164,0.004688,0.010645,0.0039,9,1,0.006872,0.008589
+dentro do braco original,M1 g7 - ReLU,10,-0.002428,0.005664,-0.006480,0.001624,0.2148,2,8,-0.003774,-0.001300
+dentro do braco original,troca g7 - ReLU,10,-0.010096,0.002000,-0.011527,-0.008665,0.0020,0,10,-0.010647,-0.009869
+dentro do braco original,M1 g7 - troca g7,10,0.007668,0.004163,0.004690,0.010646,0.0039,9,1,0.006873,0.008590
+dentro do braco isolado,M1 g7 - ReLU,10,-0.004629,0.004138,-0.007590,-0.001669,0.0039,1,9,-0.005176,-0.003716
+dentro do braco isolado,troca g7 - ReLU,10,-0.010472,0.001069,-0.011236,-0.009707,0.0020,0,10,-0.010585,-0.010261
+dentro do braco isolado,M1 g7 - troca g7,10,0.005842,0.003623,0.003250,0.008434,0.0059,9,1,0.005340,0.006571
+isolado - original (AUROC do metodo),ReLU,10,0.001007,0.002511,-0.000790,0.002803,0.2285,5,5,0.000246,0.001195
+isolado - original (AUROC do metodo),troca g7,10,0.000631,0.001432,-0.000393,0.001655,0.2871,7,3,0.000262,0.000755
+isolado - original (AUROC do metodo),M1 g7,10,-0.001195,0.003679,-0.003826,0.001437,0.3242,6,4,-0.001351,-0.000033
+isolado - original (diferenca das diferencas),M1 g7 - ReLU,10,-0.002201,0.006113,-0.006574,0.002171,0.0898,4,6,-0.002471,-0.000279
+isolado - original (diferenca das diferencas),troca g7 - ReLU,10,-0.000376,0.001862,-0.001708,0.000957,0.6250,4,6,-0.000628,0.000179
+isolado - original (diferenca das diferencas),M1 g7 - troca g7,10,-0.001826,0.004493,-0.005040,0.001389,0.1328,3,7,-0.002053,-0.000458
+isolado - campanha (AUROC do metodo),ReLU,10,0.001009,0.002511,-0.000787,0.002805,0.2266,6,4,0.000248,0.001199
+isolado - campanha (AUROC do metodo),troca g7,10,0.000632,0.001431,-0.000392,0.001656,0.2793,7,3,0.000264,0.000757
+isolado - campanha (AUROC do metodo),M1 g7,10,-0.001192,0.003680,-0.003825,0.001440,0.3398,6,4,-0.001349,-0.000031
+isolado - campanha (diferenca das diferencas),M1 g7 - ReLU,10,-0.002201,0.006113,-0.006574,0.002172,0.0840,3,7,-0.002472,-0.000278
+isolado - campanha (diferenca das diferencas),troca g7 - ReLU,10,-0.000376,0.001862,-0.001709,0.000956,0.6113,3,7,-0.000629,0.000179
+isolado - campanha (diferenca das diferencas),M1 g7 - troca g7,10,-0.001825,0.004494,-0.005040,0.001390,0.1387,3,7,-0.002053,-0.000457
+original - campanha (AUROC do metodo),ReLU,10,0.000002,0.000018,-0.000011,0.000014,0.8750,2,2,-0.000003,0.000004
+original - campanha (AUROC do metodo),troca g7,10,0.000001,0.000007,-0.000004,0.000006,0.7500,2,2,-0.000001,0.000002
+original - campanha (AUROC do metodo),M1 g7,10,0.000002,0.000007,-0.000003,0.000007,1.0000,1,0,0.000000,0.000002
+original - campanha (diferenca das diferencas),M1 g7 - ReLU,10,0.000000,0.000021,-0.000015,0.000015,1.0000,2,2,-0.000004,0.000006
+original - campanha (diferenca das diferencas),troca g7 - ReLU,10,-0.000001,0.000014,-0.000011,0.000009,1.0000,2,2,-0.000003,0.000002
+original - campanha (diferenca das diferencas),M1 g7 - troca g7,10,0.000001,0.000009,-0.000006,0.000008,1.0000,3,1,-0.000001,0.000003

@@ -1,0 +1,56 @@
+{
+ "array_index": null,
+ "ckks_n": 15,
+ "dataset": {
+  "data_path": "data/physionet2012.csv",
+  "data_sha256": "eac2417ad1130b8be8575bf1ea3652d0ae56817da7fd99a7fd00767395209838"
+ },
+ "evidence_eligible": true,
+ "finished_at": 1795334416.0514703,
+ "host": {
+  "cpu_model": "AMD EPYC 7713 64-Core Processor",
+  "cpus_available": 16,
+  "cuda_device": null,
+  "hostname": "[redacted]",
+  "kernel": "5.14.0-503.14.1.el9_5.x86_64",
+  "memory_limit_bytes": 63350767616,
+  "physical_cores_available": 16,
+  "scheduler_confines_cpus": true,
+  "slurm_cpus": 16,
+  "slurm_memory_bytes": 63350767616,
+  "torch_threads": 1,
+  "versions": {
+   "numpy": "2.4.6",
+   "pandas": "3.0.6",
+   "python": "3.11.9",
+   "scikit-learn": "1.9.1",
+   "scipy": "1.17.1",
+   "tenseal": "0.3.18",
+   "torch": "2.14.1+cpu"
+  }
+ },
+ "job_id": "205054",
+ "machine_id": "[redacted]",
+ "memory": {
+  "cgroup_memory_peak_bytes": 42637635584,
+  "max_rss_largest_child_bytes": 5211766784,
+  "max_rss_self_bytes": 3485945856,
+  "process_tree_pss_peak_bytes": 42405471232
+ },
+ "method": "relu_swap_poly3_cleartext",
+ "mode": "full",
+ "n_test": 2400,
+ "node": "[redacted]",
+ "partition": "cpuq",
+ "plaintext_device": "cpu",
+ "platform": "cenapad-apollo-cpuq",
+ "polynomial_degree": 3,
+ "replica_id": "replica-007",
+ "scheduler": "slurm",
+ "smoke_test": false,
+ "step": "inference",
+ "worker_policy": {
+  "policy": "explicit"
+ },
+ "workers": 16
+}

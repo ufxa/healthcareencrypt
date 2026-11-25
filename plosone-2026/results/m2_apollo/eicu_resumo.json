@@ -1,0 +1,137 @@
+{
+ "cohort": "data/eicu_demo.csv",
+ "n": 783,
+ "deaths": 92,
+ "cohort_sha256": "7d65dfaf8b3e601e7a300f427bec95af92326159c3c490cf6572a22f312fd580",
+ "runs": [
+  {
+   "replica": "replica-000",
+   "wall_s": 495.53759483993053,
+   "encrypt_ms": 25167.20386594534,
+   "input_ciphertext_bytes": 6856904,
+   "auroc_he": 0.7801862455168942,
+   "auroc_clear": 0.7801862455168942,
+   "max_abs_prob_diff": 2.0352396355782787e-05
+  },
+  {
+   "replica": "replica-001",
+   "wall_s": 540.7882909998298,
+   "encrypt_ms": 24545.75452953577,
+   "input_ciphertext_bytes": 6857541,
+   "auroc_he": 0.7791008620147235,
+   "auroc_clear": 0.7791165922104071,
+   "max_abs_prob_diff": 2.0748981561236057e-05
+  },
+  {
+   "replica": "replica-002",
+   "wall_s": 490.7860718667507,
+   "encrypt_ms": 26911.721769720316,
+   "input_ciphertext_bytes": 6857056,
+   "auroc_he": 0.7701818410621027,
+   "auroc_clear": 0.7701818410621027,
+   "max_abs_prob_diff": 1.6756891316083156e-05
+  },
+  {
+   "replica": "replica-003",
+   "wall_s": 488.938220705837,
+   "encrypt_ms": 30367.69785732031,
+   "input_ciphertext_bytes": 6857238,
+   "auroc_he": 0.7794626565154471,
+   "auroc_clear": 0.7794626565154471,
+   "max_abs_prob_diff": 1.9801593161616893e-05
+  },
+  {
+   "replica": "replica-004",
+   "wall_s": 515.9513338766992,
+   "encrypt_ms": 34279.331747442484,
+   "input_ciphertext_bytes": 6857493,
+   "auroc_he": 0.785487321462279,
+   "auroc_clear": 0.785487321462279,
+   "max_abs_prob_diff": 2.3518044359627233e-05
+  },
+  {
+   "replica": "replica-005",
+   "wall_s": 457.81634180247784,
+   "encrypt_ms": 26865.413706749678,
+   "input_ciphertext_bytes": 6857750,
+   "auroc_he": 0.786777197508337,
+   "auroc_clear": 0.786777197508337,
+   "max_abs_prob_diff": 1.8218732138919336e-05
+  },
+  {
+   "replica": "replica-006",
+   "wall_s": 485.58363949134946,
+   "encrypt_ms": 27341.855075210333,
+   "input_ciphertext_bytes": 6857515,
+   "auroc_he": 0.7785503051657964,
+   "auroc_clear": 0.7785503051657964,
+   "max_abs_prob_diff": 2.0685300327172307e-05
+  },
+  {
+   "replica": "replica-007",
+   "wall_s": 491.1460466608405,
+   "encrypt_ms": 23318.82943958044,
+   "input_ciphertext_bytes": 6856986,
+   "auroc_he": 0.7790222110363054,
+   "auroc_clear": 0.7790222110363054,
+   "max_abs_prob_diff": 2.0357897179579254e-05
+  },
+  {
+   "replica": "replica-008",
+   "wall_s": 523.2288001216948,
+   "encrypt_ms": 34975.43624043465,
+   "input_ciphertext_bytes": 6856889,
+   "auroc_he": 0.7799974831686907,
+   "auroc_clear": 0.7799974831686907,
+   "max_abs_prob_diff": 2.1903395575950668e-05
+  },
+  {
+   "replica": "replica-009",
+   "wall_s": 519.1405369378626,
+   "encrypt_ms": 39039.172787219286,
+   "input_ciphertext_bytes": 6857150,
+   "auroc_he": 0.7799345623859562,
+   "auroc_clear": 0.7799345623859562,
+   "max_abs_prob_diff": 1.8499517924541742e-05
+  }
+ ],
+ "host": {
+  "hostname": "[redacted]",
+  "cpu_model": "AMD EPYC 7713 64-Core Processor",
+  "cpus_available": 16,
+  "physical_cores_available": 16,
+  "slurm_cpus": 16,
+  "slurm_memory_bytes": 63350767616,
+  "scheduler_confines_cpus": true,
+  "memory_limit_bytes": 63350767616,
+  "torch_threads": 1,
+  "cuda_device": null,
+  "kernel": "5.14.0-503.14.1.el9_5.x86_64",
+  "versions": {
+   "python": "3.11.9",
+   "torch": "2.14.1+cpu",
+   "tenseal": "0.3.18",
+   "numpy": "2.4.6",
+   "scikit-learn": "1.9.1",
+   "scipy": "1.17.1",
+   "pandas": "3.0.6"
+  }
+ },
+ "job": {
+  "scheduler": "slurm",
+  "job_id": "205501",
+  "array_index": null,
+  "partition": "cpuq",
+  "node": "[redacted]",
+  "cpus_requested": "16",
+  "mem_requested_mb": "60416"
+ },
+ "dev_sha256": "eac2417ad1130b8be8575bf1ea3652d0ae56817da7fd99a7fd00767395209838",
+ "part_wall_s": 5026.471303701401,
+ "memory": {
+  "process_tree_pss_peak_bytes": 42424315904,
+  "cgroup_memory_peak_bytes": 42694320128,
+  "max_rss_self_bytes": 3532124160,
+  "max_rss_largest_child_bytes": 5235646464
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "campaign": "cluster_results/apollo_physionet2012",
+ "data": "data/physionet2012.csv",
+ "plaintext_vs_checkpoint": 4.9994470369130184e-11,
+ "he_medinfer_vs_cleartext": 2.013790108523761e-05,
+ "he_degree3_vs_cleartext": 1.958778540622763e-05,
+ "auroc_recompute_gap": 0.0,
+ "labels_match": true
+}

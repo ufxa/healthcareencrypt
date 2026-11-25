@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Exportar figura (diagrams.net embed)</title>
+<style>html,body{margin:0;height:100%}iframe{border:0;width:100%;height:100%}
+#b{position:fixed;right:8px;bottom:8px;font:13px sans-serif;background:#fffd;padding:4px 8px;border-radius:4px}</style></head>
+<body><iframe id="f" src="https://embed.diagrams.net/?embed=1&proto=json&spin=1&ui=min&lang=en&noSaveBtn=1&noExitBtn=1"></iframe>
+<div id="b"><button onclick="exportar('png')">Exportar PNG (2x)</button> <span id="s">carregando</span></div>
+<script>
+// O editor do diagrams.net roda no iframe; o diagrama é passado por postMessage e NÃO é enviado ao servidor deles.
+const f = document.getElementById('f'), st = document.getElementById('s');
+let xml = null, fmt = 'png', pronto = false;
+fetch('diagrama.drawio', {cache: 'no-store'}).then(r => r.text()).then(t => { xml = t; });
+const post = m => f.contentWindow.postMessage(JSON.stringify(m), 'https://embed.diagrams.net');
+// Só exporta depois do evento 'load' do editor e de uma pausa. Desde nov. 2026 o editor descarta as arestas livres
+// na exportação, com ou sem pausa: gere as setas com drawio_lib.Diagrama.seta(), que usa só vértices.
+window.exportar = (formato, escala) => { fmt = formato || 'png';
+  const vai = () => pronto ? setTimeout(() => post({action: 'export', format: fmt === 'png' ? 'xmlpng' : 'xmlsvg',
+    scale: escala || 2, border: 12, background: '#ffffff'}), 1500) : setTimeout(vai, 200);
+  vai(); };
+window.addEventListener('message', ev => {
+  if (ev.origin !== 'https://embed.diagrams.net') return;
+  const m = JSON.parse(ev.data);
+  if (m.event === 'init') { const go = () => xml ? post({action: 'load', xml, autosave: 0}) : setTimeout(go, 100); go(); st.textContent = 'carregado'; }
+  if (m.event === 'load') { pronto = true; st.textContent = 'pronto para exportar'; }
+  if (m.event === 'export') fetch('salvar?formato=' + fmt, {method: 'POST', body: m.data}).then(r => r.text()).then(t => st.textContent = t);
+});
+</script></body></html>

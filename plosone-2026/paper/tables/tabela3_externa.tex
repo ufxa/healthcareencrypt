@@ -1,0 +1,28 @@
+\begin{table}[!t]
+\centering
+\caption{External Validation and ICU-Type Transfer (Exploratory)}
+\label{tab:external}
+\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash\hsize=1.0\hsize}X >{\centering\arraybackslash\hsize=1.19\hsize}X >{\centering\arraybackslash\hsize=1.19\hsize}X >{\centering\arraybackslash\hsize=0.62\hsize}X}
+\toprule
+Model & eICU\par $\geq$48~h & eICU\par $\geq$24~h & Held-out\par ICU type \\
+\midrule
+\multicolumn{4}{l}{\textit{AUROC [95\% CI]}} \\
+ReLU & \hmEicuMainReluAuroc{}\par\mbox{[\hmEicuMainReluAurocLo{}, \hmEicuMainReluAurocHi{}]} & \hmEicuSensReluAuroc{}\par\mbox{[\hmEicuSensReluAurocLo{}, \hmEicuSensReluAurocHi{}]} & \hmLoioReluAuroc{} \\
+Swap, degree 7 & \hmEicuMainSwapSevenAuroc{}\par\mbox{[\hmEicuMainSwapSevenAurocLo{}, \hmEicuMainSwapSevenAurocHi{}]} & \hmEicuSensSwapSevenAuroc{}\par\mbox{[\hmEicuSensSwapSevenAurocLo{}, \hmEicuSensSwapSevenAurocHi{}]} & \hmLoioSwapSevenAuroc{} \\
+\textbf{M1 degree 7 (CKKS)}\textsuperscript{a} & \hmEicuMainMOneGSevenAuroc{}\par\mbox{[\hmEicuMainMOneGSevenAurocLo{}, \hmEicuMainMOneGSevenAurocHi{}]} & \hmEicuSensMOneGSevenAuroc{}\par\mbox{[\hmEicuSensMOneGSevenAurocLo{}, \hmEicuSensMOneGSevenAurocHi{}]} & \hmLoioMOneGSevenAuroc{} \\
+M1 degree 3 & \hmEicuMainMOneGThreeAuroc{}\par\mbox{[\hmEicuMainMOneGThreeAurocLo{}, \hmEicuMainMOneGThreeAurocHi{}]} & \hmEicuSensMOneGThreeAuroc{}\par\mbox{[\hmEicuSensMOneGThreeAurocLo{}, \hmEicuSensMOneGThreeAurocHi{}]} & n.a. \\
+APACHE IVa\textsuperscript{b} & \hmEicuMainApacheAuroc{} & \hmEicuSensApacheAuroc{} & n.a. \\
+\midrule
+\multicolumn{4}{l}{\textit{Paired difference [95\% CI]}} \\
+M1 deg.~7 $-$ ReLU & \hmEicuMainMOneGSevenMinusRelu{}\par\mbox{[\hmEicuMainMOneGSevenMinusReluLo{}, \hmEicuMainMOneGSevenMinusReluHi{}]} & \hmEicuSensMOneGSevenMinusRelu{}\par\mbox{[\hmEicuSensMOneGSevenMinusReluLo{}, \hmEicuSensMOneGSevenMinusReluHi{}]} & \hmLoioMOneGSevenMinusRelu{} \\
+M1 deg.~7 $-$ APACHE\textsuperscript{b} & \hmEicuMainMOneGSevenMinusApache{}\par\mbox{[\hmEicuMainMOneGSevenMinusApacheLo{}, \hmEicuMainMOneGSevenMinusApacheHi{}]} & \hmEicuSensMOneGSevenMinusApache{}\par\mbox{[\hmEicuSensMOneGSevenMinusApacheLo{}, \hmEicuSensMOneGSevenMinusApacheHi{}]} & n.a. \\
+\midrule
+\multicolumn{4}{l}{\textit{Transported calibration, M1 degree 7\textsuperscript{c}}} \\
+O/E [95\% CI] & \hmEicuMainMOneGSevenOe{}\par\mbox{[\hmEicuMainMOneGSevenOeLo{}, \hmEicuMainMOneGSevenOeHi{}]} & \hmEicuSensMOneGSevenOe{}\par\mbox{[\hmEicuSensMOneGSevenOeLo{}, \hmEicuSensMOneGSevenOeHi{}]} & n.a. \\
+NB at 10\% [95\% CI] & \hmEicuMainMOneGSevenNbTen{}\par\mbox{[\hmEicuMainMOneGSevenNbTenLo{}, \hmEicuMainMOneGSevenNbTenHi{}]} & \hmEicuSensMOneGSevenNbTen{}\par\mbox{[\hmEicuSensMOneGSevenNbTenLo{}, \hmEicuSensMOneGSevenNbTenHi{}]} & n.a. \\
+NB at 10\%, treat all & \hmEicuMainTreatAllNbTen{} & \hmEicuSensTreatAllNbTen{} & n.a. \\
+\bottomrule
+\end{tabularx}
+\tablenota{All exploratory; cleartext evaluation unless marked CKKS. Swap: post-training ReLU-to-polynomial swap. eICU-CRD Demo, networks trained on PhysioNet 2012 without retraining: $\geq$48~h stays (\hmEicuMainN{} stays, \hmEicuMainHospitals{} hospitals, \hmEicuMainDeaths{} deaths) and $\geq$24~h stays (\hmEicuSensN{}, \hmEicuSensHospitals{}, \hmEicuSensDeaths{}); means over \hmNReplicas{} seeds with patient-bootstrap intervals (\hmEicuNBoot{} resamples). Held-out type: trained on three PhysioNet ICU types, tested on the fourth; unweighted mean over the \hmLoioNTypes{} types. \textsuperscript{a}Cleartext evaluation of the circuit function; measured under CKKS on the $\geq$48~h stays: \hmEicuCkksAuroc{} (maximum probability difference $\hmEicuCkksProbErrMax{}$). \textsuperscript{b}On the \hmEicuMainApacheN{} and \hmEicuSensApacheN{} stays with a score (M1 degree 7 on them: \hmEicuMainApacheMOneGSevenSame{} and \hmEicuSensApacheMOneGSevenSame{}). \textsuperscript{c}Post-review: observed-to-expected ratio of deaths (O/E) and net benefit (NB) with Platt recalibration transported from PhysioNet, not refitted on eICU. n.a.: not run or not applicable.}
+\end{table}

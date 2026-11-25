@@ -1,0 +1,8 @@
+method,n,auroc_mean,ci_low,ci_high,latency_ms_per_batch
+aat3_cleartext,10,0.8232,0.8206,0.8258,5.2
+aat7_cleartext,10,0.8328,0.8310,0.8346,5.8
+he_aat3,10,0.8232,0.8206,0.8258,330786.3
+he_aat7,10,0.8328,0.8310,0.8346,324841.3
+plaintext,10,0.8352,0.8327,0.8378,1.9
+relu_swap_poly3_cleartext,10,0.8175,0.8157,0.8192,5.8
+relu_swap_poly7_cleartext,10,0.8251,0.8235,0.8268,6.8

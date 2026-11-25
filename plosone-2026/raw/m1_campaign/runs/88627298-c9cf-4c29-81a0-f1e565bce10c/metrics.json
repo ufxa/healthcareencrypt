@@ -1,0 +1,16 @@
+{
+ "accuracy": 0.8729166666666667,
+ "auroc": 0.8282014872122817,
+ "ece": 0.15264585441754513,
+ "evidence_eligible": true,
+ "is_he": false,
+ "is_plaintext": true,
+ "lambda_bits": 128,
+ "machine_id": "[redacted]",
+ "method": "plaintext",
+ "replica_id": "replica-002",
+ "split_seed": 42,
+ "threshold": 0.885,
+ "threshold_source": "validation",
+ "train_seed": 44
+}

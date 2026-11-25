@@ -1,0 +1,175 @@
+{
+ "seed": 51,
+ "torch_threads": 3,
+ "relu_reference": {
+  "test_auroc": 0.83581700537943,
+  "val_auroc": 0.8388661741359278,
+  "source": "campaign checkpoint"
+ },
+ "swap7": {
+  "test_auroc": 0.8256349707100935
+ },
+ "m1_7": {
+  "grid": [
+   {
+    "init": "scratch",
+    "lambda": 0.0,
+    "lr": 0.0005,
+    "max_epochs": 60,
+    "epochs_run": 50,
+    "status": "ok",
+    "val_auroc": 0.8403561830937197,
+    "best_epoch": 41,
+    "val_max_abs_preactivation": 2.8971985078177904,
+    "val_in_domain": true,
+    "test_auroc_not_used_for_selection": 0.8326651180213042
+   },
+   {
+    "init": "scratch",
+    "lambda": 0.01,
+    "lr": 0.0005,
+    "max_epochs": 60,
+    "epochs_run": 50,
+    "status": "ok",
+    "val_auroc": 0.8403561830937197,
+    "best_epoch": 41,
+    "val_max_abs_preactivation": 2.8971985078177904,
+    "val_in_domain": true,
+    "test_auroc_not_used_for_selection": 0.8326651180213042
+   },
+   {
+    "init": "finetune",
+    "lambda": 0.0,
+    "lr": 0.0001,
+    "max_epochs": 40,
+    "epochs_run": 29,
+    "status": "ok",
+    "val_auroc": 0.8358595489175263,
+    "best_epoch": 20,
+    "val_max_abs_preactivation": 2.981393888864971,
+    "val_in_domain": true,
+    "test_auroc_not_used_for_selection": 0.8331422451179928
+   },
+   {
+    "init": "finetune",
+    "lambda": 0.01,
+    "lr": 0.0001,
+    "max_epochs": 40,
+    "epochs_run": 29,
+    "status": "ok",
+    "val_auroc": 0.8358595489175263,
+    "best_epoch": 20,
+    "val_max_abs_preactivation": 2.981393888864971,
+    "val_in_domain": true,
+    "test_auroc_not_used_for_selection": 0.8331422451179928
+   }
+  ],
+  "selected": {
+   "init": "scratch",
+   "lambda": 0.0,
+   "val_auroc": 0.8403561830937197,
+   "rule": "best validation AUROC, in-domain",
+   "test_auroc": 0.8326651180213042
+  },
+  "scratch_only": {
+   "init": "scratch",
+   "lambda": 0.0,
+   "val_auroc": 0.8403561830937197,
+   "rule": "best validation AUROC, in-domain",
+   "test_auroc": 0.8326651180213042
+  },
+  "finetune_only": {
+   "init": "finetune",
+   "lambda": 0.0,
+   "val_auroc": 0.8358595489175263,
+   "rule": "best validation AUROC, in-domain",
+   "test_auroc": 0.8331422451179928
+  }
+ },
+ "relu_budget": {
+  "grid": [
+   {
+    "init": "scratch",
+    "lambda": 0.0,
+    "lr": 0.0005,
+    "max_epochs": 60,
+    "epochs_run": 17,
+    "status": "ok",
+    "val_auroc": 0.8388484359340493,
+    "best_epoch": 8,
+    "val_max_abs_preactivation": 2.5203802976285035,
+    "val_in_domain": true,
+    "test_auroc_not_used_for_selection": 0.8358640059591037
+   },
+   {
+    "init": "scratch",
+    "lambda": 0.01,
+    "lr": 0.0005,
+    "max_epochs": 60,
+    "epochs_run": 17,
+    "status": "ok",
+    "val_auroc": 0.8388484359340493,
+    "best_epoch": 8,
+    "val_max_abs_preactivation": 2.5203802976285035,
+    "val_in_domain": true,
+    "test_auroc_not_used_for_selection": 0.8358640059591037
+   },
+   {
+    "init": "finetune",
+    "lambda": 0.0,
+    "lr": 0.0001,
+    "max_epochs": 40,
+    "epochs_run": 9,
+    "status": "ok",
+    "val_auroc": 0.8380236095467002,
+    "best_epoch": 0,
+    "val_max_abs_preactivation": 2.5270163719249736,
+    "val_in_domain": true,
+    "test_auroc_not_used_for_selection": 0.8378394545653942
+   },
+   {
+    "init": "finetune",
+    "lambda": 0.01,
+    "lr": 0.0001,
+    "max_epochs": 40,
+    "epochs_run": 9,
+    "status": "ok",
+    "val_auroc": 0.8380236095467002,
+    "best_epoch": 0,
+    "val_max_abs_preactivation": 2.5270163719249736,
+    "val_in_domain": true,
+    "test_auroc_not_used_for_selection": 0.8378394545653942
+   }
+  ],
+  "selected": {
+   "init": "scratch",
+   "lambda": 0.0,
+   "val_auroc": 0.8388484359340493,
+   "rule": "best validation AUROC, in-domain",
+   "test_auroc": 0.8358640059591037,
+   "same_choice_without_domain_preference": true
+  },
+  "scratch_only": {
+   "init": "scratch",
+   "lambda": 0.0,
+   "val_auroc": 0.8388484359340493,
+   "rule": "best validation AUROC, in-domain",
+   "test_auroc": 0.8358640059591037
+  },
+  "finetune_only": {
+   "init": "finetune",
+   "lambda": 0.0,
+   "val_auroc": 0.8380236095467002,
+   "rule": "best validation AUROC, in-domain",
+   "test_auroc": 0.8378394545653942
+  }
+ },
+ "campaign_check": {
+  "relu_reference_test_auroc_diff": 0.0,
+  "swap7_test_auroc_diff": 0.0,
+  "m1_selected_test_auroc_diff": 0.0,
+  "m1_selected_test_auroc_diff_vs_he": 0.0,
+  "m1_grid_val_auroc_max_abs_diff": 0.0,
+  "m1_same_selection": true
+ }
+}

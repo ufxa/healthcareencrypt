@@ -1,0 +1,6 @@
+contrast,role,mean_diff,signflip_p_vs_0,signflip_p_vs_margin,patient_ci_low,patient_ci_high,twolevel_ci_low,twolevel_ci_high
+he_aat7 - plaintext,confirmatory (H3),-0.00243,0.2129,0.3594,-0.00551,0.00073,-0.00706,0.00255
+he_aat7 - relu_swap_poly7_cleartext,"exploratory: recovered by M1, deg 7",0.00767,0.0039,,0.00318,0.01264,0.00250,0.01381
+relu_swap_poly7_cleartext - plaintext,"exploratory: post-training swap, deg 7",-0.01010,0.0020,,-0.01601,-0.00411,-0.01620,-0.00383
+he_aat3 - plaintext,exploratory: M1 deg 3,-0.01202,0.0020,,-0.01841,-0.00566,-0.01928,-0.00474
+he_aat3 - relu_swap_poly3_cleartext,"exploratory: recovered by M1, deg 3",0.00572,0.0078,,0.00147,0.01012,0.00077,0.01177

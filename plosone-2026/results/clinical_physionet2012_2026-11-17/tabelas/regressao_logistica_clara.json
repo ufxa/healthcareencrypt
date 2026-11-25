@@ -1,0 +1,23 @@
+{
+ "model": "LogisticRegression(lbfgs, C=1.0), cleartext; same procedure as src/he_logreg.py",
+ "data": "data/physionet2012.csv",
+ "auroc": 0.8168544078710304,
+ "accuracy": 0.8666666666666667,
+ "threshold": 0.56,
+ "brier": 0.10036092850656422,
+ "ece": 0.01774081278902789,
+ "calibration_in_the_large": -0.024504483677390353,
+ "calibration_slope": 0.9128287434577942,
+ "observed_expected": 0.9837980212438704,
+ "mean_predicted_risk": 0.14442327618598938,
+ "net_benefit_5": 0.10859649122807016,
+ "net_benefit_10": 0.08476851851851852,
+ "net_benefit_15": 0.06411764705882353,
+ "net_benefit_20": 0.0503125,
+ "net_benefit_30": 0.026666666666666665,
+ "sensitivity_10": 0.844574780058651,
+ "specificity_10": 0.6304031083050025,
+ "ppv_10": 0.27454718779790277,
+ "npv_10": 0.9607698001480385,
+ "alerts_per_100_10": 43.708333333333336
+}

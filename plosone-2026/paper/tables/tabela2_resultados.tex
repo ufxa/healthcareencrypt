@@ -1,0 +1,32 @@
+\begin{table*}[!t]
+\centering
+\caption{Mortality Prediction Results on PhysioNet 2012}
+\label{tab:results}
+\footnotesize
+\begin{tabularx}{\linewidth}{L c c c c c c}
+\toprule
+Method & AUROC [95\% CI] & $\Delta$AUROC [95\% CI] & ECE & NB & Sens/Spec (\%) & Latency (s) \\
+\midrule
+\multicolumn{7}{l}{\textit{Cleartext reference}} \\
+ReLU MLP & \hmReluAuroc{} [\hmReluAurocLo{}, \hmReluAurocHi{}] & ref. & \hmReluEce{} & \hmReluNbTen{} & \hmReluSensTen{}/\hmReluSpecTen{} & \hmReluLatency{} \\
+\midrule
+\multicolumn{7}{l}{\textit{Post-training ReLU-to-polynomial swap, CKKS (17 Nov campaign)}} \\
+Degree 7 & \hmSwapSevenAuroc{} [\hmSwapSevenAurocLo{}, \hmSwapSevenAurocHi{}] & \hmSwapSevenDauroc{} [\hmSwapSevenDaurocLo{}, \hmSwapSevenDaurocHi{}] & \hmSwapSevenEce{} & \hmSwapSevenNbTen{} & \hmSwapSevenSensTen{}/\hmSwapSevenSpecTen{} & \hmSwapSevenLatency{} \\
+Degree 3 & \hmSwapThreeAuroc{} [\hmSwapThreeAurocLo{}, \hmSwapThreeAurocHi{}] & \hmSwapThreeDauroc{} [\hmSwapThreeDaurocLo{}, \hmSwapThreeDaurocHi{}] & \hmSwapThreeEce{} & \hmSwapThreeNbTen{} & \hmSwapThreeSensTen{}/\hmSwapThreeSpecTen{} & \hmSwapThreeLatency{} \\
+\midrule
+\multicolumn{7}{l}{\textit{Approximation-aware training (M1), CKKS}} \\
+\textbf{Degree 7}\textsuperscript{a} & \hmMOneGSevenAuroc{} [\hmMOneGSevenAurocLo{}, \hmMOneGSevenAurocHi{}] & \hmHThreeDauroc{} [\hmHThreeDaurocLo{}, \hmHThreeDaurocHi{}] & \hmMOneGSevenEce{} & \hmMOneGSevenNbTen{} & \hmMOneGSevenSensTen{}/\hmMOneGSevenSpecTen{} & \hmMOneGSevenLatency{} \\
+Degree 3 & \hmMOneGThreeAuroc{} [\hmMOneGThreeAurocLo{}, \hmMOneGThreeAurocHi{}] & \hmMOneGThreeDauroc{} [\hmMOneGThreeDaurocLo{}, \hmMOneGThreeDaurocHi{}] & \hmMOneGThreeEce{} & \hmMOneGThreeNbTen{} & \hmMOneGThreeSensTen{}/\hmMOneGThreeSpecTen{} & \hmMOneGThreeLatency{} \\
+\midrule
+\multicolumn{7}{l}{\textit{Other privacy-preserving baselines}} \\
+Logistic regression, CKKS ($n=2^{13}$) & \hmLrAuroc{} & \hmLrDauroc{} [\hmLrDaurocLo{}, \hmLrDaurocHi{}] & \hmLrEce{} & \hmLrNbTen{} & \hmLrSensTen{}/\hmLrSpecTen{} & \hmLrLatency{} \\
+DP-SGD, $\varepsilon=\hmDpEpsilon{}$ (cleartext)\textsuperscript{b} & \hmDpAuroc{} [\hmDpAurocLo{}, \hmDpAurocHi{}] & \hmDpDauroc{} [\hmDpDaurocLo{}, \hmDpDaurocHi{}] & n.a. & n.a. & n.a. & \hmDpLatency{} \\
+Shallow MLP, $x^2$, CKKS ($n=2^{13}$)\textsuperscript{c} & \hmShallowAuroc{} [\hmShallowAurocLo{}, \hmShallowAurocHi{}] & \hmShallowDauroc{} [\hmShallowDaurocLo{}, \hmShallowDaurocHi{}] & n.a. & n.a. & n.a. & \hmShallowLatency{} \\
+\midrule
+\multicolumn{7}{l}{\textit{Severity scores, univariate logistic (\hmNScorePatients{} patients with both scores)}} \\
+SAPS-I & \hmSapsAuroc{} [\hmSapsAurocLo{}, \hmSapsAurocHi{}] & \hmSapsDauroc{} [\hmSapsDaurocLo{}, \hmSapsDaurocHi{}] & \hmSapsEce{} & \hmSapsNbTen{} & \hmSapsSensTen{}/\hmSapsSpecTen{} & n.a. \\
+SOFA & \hmSofaAuroc{} [\hmSofaAurocLo{}, \hmSofaAurocHi{}] & \hmSofaDauroc{} [\hmSofaDaurocLo{}, \hmSofaDaurocHi{}] & \hmSofaEce{} & \hmSofaNbTen{} & \hmSofaSensTen{}/\hmSofaSpecTen{} & n.a. \\
+\bottomrule
+\end{tabularx}
+\tablenota{Means over \hmNReplicas{} training seeds with 95\% t intervals, on the \hmNTestPatients{} test patients; logistic regression is one deterministic model (no seed interval); score intervals are patient bootstraps. $\Delta$AUROC is paired with the ReLU network (per seed; per patient bootstrap for scores). \textsuperscript{a}Only this contrast (H3) is confirmatory; all other contrasts and all threshold metrics are exploratory, with nominal intervals and no multiplicity correction. ECE after Platt recalibration fitted on each validation split (scores: logistic fit on training data). NB: net benefit at a \hmNbThreshold{}\% risk threshold; Sens/Spec: flagging recalibrated risk $\geq$\hmNbThreshold{}\%. Latency per batch of \hmOursBatch{}; CKKS rows include encryption and decryption (MLP: \hmOursWorkers{} workers; logistic regression: \hmLrCores{} core). Swap rows reuse the reference ReLU weights. \textsuperscript{b}Accountant $\varepsilon$ of training only; validation predictions were not stored, so recalibrated metrics are n.a. \textsuperscript{c}48--16--1 network inspired by \cite{haq2025privacy}, from a later job (Job 2 in Table~\ref{tab:latency}): latency for all \hmShallowBatch{} test records in one batch, not comparable with the other rows; predictions were not stored, so threshold metrics are n.a. n.a.: not applicable or not available.}
+\end{table*}

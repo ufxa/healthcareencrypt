@@ -1,0 +1,35 @@
+% Gerado por scripts/gerar_fig1.py -- não editar à mão.
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[
+  font=\footnotesize, >={Stealth[length=2.2mm]},
+  role/.style={draw=black!70, rounded corners=2pt, align=center, inner sep=3pt, fill=white},
+  stp/.style={draw=black!40, rounded corners=1pt, align=center, inner sep=2pt, fill=black!3,
+               font=\footnotesize, text width=2.75cm},
+  flow/.style={->, thick, draw=black!75},
+  lab/.style={font=\footnotesize, align=center, inner sep=1pt}]
+% Data Owner (holds the secret key)
+\node[role, text width=2.75cm] (dotitle) {\textbf{Data Owner}\\holds secret key $sk$};
+\node[stp, below=1.5mm of dotitle] (enc) {Encrypt one CKKS ciphertext per feature (\hmNFeatures{}), \hmOursBatch{} patients each};
+\node[stp, below=1.5mm of enc] (dec) {Decrypt; sigmoid; Platt recalibration $\to$ risk};
+\begin{scope}[on background layer]
+\node[draw=black!70, dashed, rounded corners=3pt, fit=(dotitle)(enc)(dec), inner sep=2.5pt, fill=black!1] (do) {};
+\end{scope}
+% Inference server (no secret key)
+\node[role, text width=2.75cm, right=19mm of dotitle] (srvtitle) {\textbf{Inference Server}\\no $sk$; public keys};
+\node[stp, below=1.5mm of srvtitle] (mlp) {MLP \mbox{\hmOursArch{}}; degree-\hmOursDegree{} Chebyshev activation on $[-\hmReluDomain{},\hmReluDomain{}]$; $n=2^{\hmOursLogN{}}$};
+\node[stp, below=1.5mm of mlp] (out) {Encrypted logit per patient slot};
+\begin{scope}[on background layer]
+\node[draw=black!70, rounded corners=3pt, fit=(srvtitle)(mlp)(out), inner sep=2.5pt] (srv) {};
+\end{scope}
+% Audit log
+\node[role, text width=7.6cm, anchor=north] (audit) at ($(do.west |- srv.south)!0.5!(srv.south east) + (0,-7mm)$)
+  {\textbf{Audit log}: per batch, SHA-256 commitments to input and output ciphertexts, chained to the previous record's hash};
+% Flows
+\draw[flow] (enc.east -| do.east) -- node[lab, above] {(1) $\mathrm{Enc}(x)$} (enc.east -| srv.west);
+\draw[flow] (dec.east -| srv.west) -- node[lab, above] {(2) $\mathrm{Enc}(z)$} (dec.east -| do.east);
+\draw[flow, densely dashed] (srv.south) -- node[lab, right, xshift=1mm] {(3) commit} (srv.south |- audit.north);
+\end{tikzpicture}
+\caption{Logical roles of HE-MedInfer. Only the Data Owner (dashed box) holds the secret key; the server computes on ciphertexts. In the experiments, all roles ran in one process.}
+\label{fig:overview}
+\end{figure}

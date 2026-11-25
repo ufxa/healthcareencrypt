@@ -1,0 +1,211 @@
+{
+ "seed": 46,
+ "torch_threads": 3,
+ "n_inner_train": 8640,
+ "n_validation": 960,
+ "n_test": 2400,
+ "high_missing": {
+  "original_all_rows": [
+   "height_cm",
+   "albumin_mean",
+   "alp_mean",
+   "alt_mean",
+   "ast_mean",
+   "bilirubin_mean",
+   "cholesterol_mean",
+   "lactate_mean",
+   "resprate_mean",
+   "sao2_mean",
+   "tropi_mean",
+   "tropt_mean",
+   "resp_rate_max"
+  ],
+  "outer_train": [
+   "height_cm",
+   "albumin_mean",
+   "alp_mean",
+   "alt_mean",
+   "ast_mean",
+   "bilirubin_mean",
+   "cholesterol_mean",
+   "lactate_mean",
+   "resprate_mean",
+   "sao2_mean",
+   "tropi_mean",
+   "tropt_mean",
+   "resp_rate_max"
+  ],
+  "inner_train": [
+   "height_cm",
+   "albumin_mean",
+   "alp_mean",
+   "alt_mean",
+   "ast_mean",
+   "bilirubin_mean",
+   "cholesterol_mean",
+   "lactate_mean",
+   "resprate_mean",
+   "sao2_mean",
+   "tropi_mean",
+   "tropt_mean",
+   "resp_rate_max"
+  ],
+  "added_in_inner": [],
+  "removed_in_inner": [],
+  "rates_of_changed_columns": {}
+ },
+ "arms": {
+  "original": {
+   "relu_reference": {
+    "test_auroc": 0.8348129020863984,
+    "val_auroc": 0.8547152575143458,
+    "best_epoch": 6
+   },
+   "swap7": {
+    "test_auroc": 0.8251364797135529,
+    "val_auroc": 0.8329859602132131,
+    "test_max_abs_preactivation": 2.722236330713145
+   },
+   "m1_7": {
+    "grid": [
+     {
+      "init": "scratch",
+      "lambda": 0.0,
+      "lr": 0.0005,
+      "max_epochs": 60,
+      "epochs_run": 60,
+      "status": "ok",
+      "val_auroc": 0.8564358630965578,
+      "best_epoch": 56,
+      "val_max_abs_preactivation": 2.760450938784332,
+      "val_in_domain": true,
+      "test_auroc_not_used_for_selection": 0.83446253412883
+     },
+     {
+      "init": "scratch",
+      "lambda": 0.01,
+      "lr": 0.0005,
+      "max_epochs": 60,
+      "epochs_run": 60,
+      "status": "ok",
+      "val_auroc": 0.8564358630965578,
+      "best_epoch": 56,
+      "val_max_abs_preactivation": 2.760450938784332,
+      "val_in_domain": true,
+      "test_auroc_not_used_for_selection": 0.83446253412883
+     },
+     {
+      "init": "finetune",
+      "lambda": 0.0,
+      "lr": 0.0001,
+      "max_epochs": 40,
+      "epochs_run": 40,
+      "status": "ok",
+      "val_auroc": 0.8508217222020203,
+      "best_epoch": 39,
+      "val_max_abs_preactivation": 3.1634916044790367,
+      "val_in_domain": true,
+      "test_auroc_not_used_for_selection": 0.8332960651969252
+     },
+     {
+      "init": "finetune",
+      "lambda": 0.01,
+      "lr": 0.0001,
+      "max_epochs": 40,
+      "epochs_run": 40,
+      "status": "ok",
+      "val_auroc": 0.8508217222020203,
+      "best_epoch": 39,
+      "val_max_abs_preactivation": 3.1634916044790367,
+      "val_in_domain": true,
+      "test_auroc_not_used_for_selection": 0.8332960651969252
+     }
+    ],
+    "selected": {
+     "init": "scratch",
+     "lambda": 0.0,
+     "val_auroc": 0.8564358630965578,
+     "rule": "best validation AUROC, in-domain",
+     "test_auroc": 0.83446253412883
+    }
+   },
+   "wall_s": 76.28179799600002
+  },
+  "isolado": {
+   "relu_reference": {
+    "test_auroc": 0.8347388405669124,
+    "val_auroc": 0.8545023990918041,
+    "best_epoch": 6
+   },
+   "swap7": {
+    "test_auroc": 0.8249014768151837,
+    "val_auroc": 0.8328263163963069,
+    "test_max_abs_preactivation": 2.7321686481151954
+   },
+   "m1_7": {
+    "grid": [
+     {
+      "init": "scratch",
+      "lambda": 0.0,
+      "lr": 0.0005,
+      "max_epochs": 60,
+      "epochs_run": 60,
+      "status": "ok",
+      "val_auroc": 0.8559924080495961,
+      "best_epoch": 56,
+      "val_max_abs_preactivation": 2.7612674480720836,
+      "val_in_domain": true,
+      "test_auroc_not_used_for_selection": 0.834449715788919
+     },
+     {
+      "init": "scratch",
+      "lambda": 0.01,
+      "lr": 0.0005,
+      "max_epochs": 60,
+      "epochs_run": 60,
+      "status": "ok",
+      "val_auroc": 0.8559924080495961,
+      "best_epoch": 56,
+      "val_max_abs_preactivation": 2.7612674480720836,
+      "val_in_domain": true,
+      "test_auroc_not_used_for_selection": 0.834449715788919
+     },
+     {
+      "init": "finetune",
+      "lambda": 0.0,
+      "lr": 0.0001,
+      "max_epochs": 40,
+      "epochs_run": 40,
+      "status": "ok",
+      "val_auroc": 0.8504048744578762,
+      "best_epoch": 39,
+      "val_max_abs_preactivation": 3.1710027679206507,
+      "val_in_domain": true,
+      "test_auroc_not_used_for_selection": 0.8333359444766486
+     },
+     {
+      "init": "finetune",
+      "lambda": 0.01,
+      "lr": 0.0001,
+      "max_epochs": 40,
+      "epochs_run": 40,
+      "status": "ok",
+      "val_auroc": 0.8504048744578762,
+      "best_epoch": 39,
+      "val_max_abs_preactivation": 3.1710027679206507,
+      "val_in_domain": true,
+      "test_auroc_not_used_for_selection": 0.8333359444766486
+     }
+    ],
+    "selected": {
+     "init": "scratch",
+     "lambda": 0.0,
+     "val_auroc": 0.8559924080495961,
+     "rule": "best validation AUROC, in-domain",
+     "test_auroc": 0.834449715788919
+    }
+   },
+   "wall_s": 76.09187512799872
+  }
+ }
+}

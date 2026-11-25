@@ -1,0 +1,57 @@
+{
+ "accuracy": 0.8570833333333333,
+ "audit_chain_verified": true,
+ "audit_commit_ms": [
+  219.663605093956,
+  220.51407024264336,
+  220.2719748020172,
+  218.9687043428421,
+  218.94655749201775
+ ],
+ "audit_entries": 5,
+ "audit_tamper_detected": true,
+ "auroc": 0.8186817334383487,
+ "batch_records": [
+  512,
+  512,
+  512,
+  512,
+  352
+ ],
+ "chebyshev_linf": 0.4688670117626563,
+ "chebyshev_rmse": 0.18046716043666863,
+ "cleartext_polynomial_auroc": 0.8186817334383487,
+ "ece": 0.2700278428801339,
+ "encrypt_ms_per_batch": [
+  9494.205292314291,
+  8969.495635479689,
+  9372.023314237595,
+  9248.869236558676,
+  9008.320536464453
+ ],
+ "encrypt_records_per_s": 52.06874096127054,
+ "evidence_eligible": true,
+ "input_bytes_per_batch": [
+  329148910,
+  329152075,
+  329154374,
+  329149767,
+  329154193
+ ],
+ "input_ciphertext_bytes": 6857794,
+ "is_he": true,
+ "is_plaintext": false,
+ "lambda_bits": 128,
+ "latency_ms_per_real_record": 717.5195762515068,
+ "latency_ms_per_record": 672.6746027357876,
+ "machine_id": "[redacted]",
+ "method": "he_degree3",
+ "n_test": 2400,
+ "n_workers": 16,
+ "polynomial_degree": 3,
+ "replica_id": "replica-004",
+ "split_seed": 42,
+ "threshold": 0.715,
+ "threshold_source": "validation",
+ "train_seed": 46
+}

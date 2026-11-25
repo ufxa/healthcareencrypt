@@ -1,0 +1,18 @@
+{
+ "accuracy": 0.8658333333333333,
+ "auroc": 0.8259668232877903,
+ "ece": 0.18187717357384256,
+ "evidence_eligible": true,
+ "is_he": false,
+ "is_plaintext": false,
+ "lambda_bits": 128,
+ "machine_id": "[redacted]",
+ "method": "relu_swap_poly7_cleartext",
+ "polynomial_degree": 7,
+ "replica_id": "replica-001",
+ "split_seed": 42,
+ "test_max_abs_preactivation": 2.8297790301393224,
+ "threshold": 0.8250000000000001,
+ "threshold_source": "validation",
+ "train_seed": 43
+}

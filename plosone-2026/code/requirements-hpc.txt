@@ -1,0 +1,8 @@
+# Dependencies for the CENAPAD-UFC cpuq campaign (src/experiments/run_replications.py).
+# PyTorch is installed separately from the CPU-only index (see slurm/setup_env.sbatch).
+# tenseal pinned to the version validated end-to-end with real CKKS on 2026-10-20.
+numpy
+pandas
+scipy
+scikit-learn
+tenseal==0.3.18

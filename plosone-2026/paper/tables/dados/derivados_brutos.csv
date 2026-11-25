@@ -1,0 +1,76 @@
+chave,valor,fonte,rotulo
+swap7ckks_auroc_mean,0.8251228068176477,ANTERIOR/runs/*/metrics.json,medido
+swap7ckks_auroc_lo,0.8234862698717503,ANTERIOR/runs/*/metrics.json,medido
+swap7ckks_auroc_hi,0.8267593437635451,ANTERIOR/runs/*/metrics.json,medido
+swap7ckks_dauroc_mean,-0.010095012383940538,ANTERIOR/runs/*/metrics.json,medido
+swap7ckks_dauroc_lo,-0.01152677261628058,ANTERIOR/runs/*/metrics.json,medido
+swap7ckks_dauroc_hi,-0.008663252151600496,ANTERIOR/runs/*/metrics.json,medido
+swap7ckks_ckks_auroc_err_max,1.424259990168153e-06,ANTERIOR/runs/*/metrics.json,medido
+swap7ckks_latency_s,283.46179050922393,ANTERIOR/runs/*/latency.jsonl,medido
+swap7ckks_mem_gb,42.6782560256,ANTERIOR/runs/*/manifest.json (cgroup_memory_peak_bytes),medido
+swap3ckks_auroc_mean,0.8174853550466518,ANTERIOR/runs/*/metrics.json,medido
+swap3ckks_auroc_lo,0.8157246358767252,ANTERIOR/runs/*/metrics.json,medido
+swap3ckks_auroc_hi,0.8192460742165784,ANTERIOR/runs/*/metrics.json,medido
+swap3ckks_dauroc_mean,-0.017732464154936622,ANTERIOR/runs/*/metrics.json,medido
+swap3ckks_dauroc_lo,-0.01886478117170841,ANTERIOR/runs/*/metrics.json,medido
+swap3ckks_dauroc_hi,-0.016600147138164836,ANTERIOR/runs/*/metrics.json,medido
+swap3ckks_ckks_auroc_err_max,0.0,ANTERIOR/runs/*/metrics.json,medido
+swap3ckks_latency_s,288.1567879199982,ANTERIOR/runs/*/latency.jsonl,medido
+swap3ckks_mem_gb,47.109246156800005,ANTERIOR/runs/*/manifest.json (cgroup_memory_peak_bytes),medido
+check_relu_campaigns_max_diff,0.0,BRUTO/runs_m1/*/metrics.json x ANTERIOR/runs/*/metrics.json,medido
+check_swap7_vs_17nov_max_diff,1.424259990168153e-06,BRUTO/runs_m1/*/metrics.json x ANTERIOR/runs/*/metrics.json,medido
+check_swap3_vs_17nov_max_diff,0.0,BRUTO/runs_m1/*/metrics.json x ANTERIOR/runs/*/metrics.json,medido
+m1g7_latency_s,324.84134775161743,BRUTO/runs_m1/*/latency.jsonl,medido
+m1g7_ms_per_real_record,676.7528078158696,BRUTO/runs_m1/*/metrics.json,medido
+m1g7_mem_gb,42.870414540800006,BRUTO/runs_m1/*/manifest.json (cgroup_memory_peak_bytes),medido
+m1g3_latency_s,330.78626722335815,BRUTO/runs_m1/*/latency.jsonl,medido
+m1g3_ms_per_real_record,689.1380567153294,BRUTO/runs_m1/*/metrics.json,medido
+m1g3_mem_gb,46.98395648,BRUTO/runs_m1/*/manifest.json (cgroup_memory_peak_bytes),medido
+m1g3_mem_rose_replicas,10.0,BRUTO/runs_m1/*/manifest.json,medido
+ckks15_input_ciphertext_mb,6.856697,ANTERIOR/runs/*/metrics.json (input_ciphertext_bytes),medido
+ckks15_input_batch_mb,329.14923194,ANTERIOR/runs/*/metrics.json (input_bytes_per_batch),medido
+dpsgd_auroc_mean,0.7763012395334694,BRUTO/extras/dpsgd.json,medido
+dpsgd_auroc_lo,0.7708802961457246,BRUTO/extras/dpsgd.json,medido
+dpsgd_auroc_hi,0.7817221829212142,BRUTO/extras/dpsgd.json,medido
+dpsgd_dauroc_mean,-0.05891657966811892,BRUTO/extras/dpsgd.json x BRUTO/runs_m1/*/metrics.json,medido
+dpsgd_dauroc_lo,-0.06455434258399569,BRUTO/extras/dpsgd.json x BRUTO/runs_m1/*/metrics.json,medido
+dpsgd_dauroc_hi,-0.05327881675224216,BRUTO/extras/dpsgd.json x BRUTO/runs_m1/*/metrics.json,medido
+dpsgd_latency_s,0.0031860198974609376,BRUTO/extras/dpsgd.json (infer_time_ms_per_512),medido
+lr_mem_gb,0.33277952,BRUTO/extras/he_logreg.json (memory),medido
+lr_input_batch_mb,11.284162,BRUTO/extras/he_logreg.json,medido
+lr_cpus,1.0,BRUTO/extras/he_logreg.json (host.cpus_usable),medido
+m1_workers,16.0,BRUTO/runs_m1/*/manifest.json (workers),medido
+lr_ms_per_real_record,0.9620986989078423,BRUTO/extras/he_logreg.json,medido
+lr_dauroc_mean,-0.018364835590548113,BRUTO/extras/he_logreg.json x BRUTO/runs_m1/*/metrics.json,medido
+lr_dauroc_lo,-0.02090780637462812,BRUTO/extras/he_logreg.json x BRUTO/runs_m1/*/metrics.json,medido
+lr_dauroc_hi,-0.015821864806468106,BRUTO/extras/he_logreg.json x BRUTO/runs_m1/*/metrics.json,medido
+check_lr_reproduction_auroc_diff,0.0,reprodução local x BRUTO/extras/he_logreg.json,medido
+lr_ece_recal,0.015176585511480788,reprodução em claro de src/he_logreg.py + Platt na validação (gerar_derivados_brutos.py),medido
+lr_nb10,0.08435185185185184,reprodução em claro de src/he_logreg.py + Platt na validação (gerar_derivados_brutos.py),medido
+lr_sens10,0.8504398826979472,reprodução em claro de src/he_logreg.py + Platt na validação (gerar_derivados_brutos.py),medido
+lr_spec10,0.6172899465760078,reprodução em claro de src/he_logreg.py + Platt na validação (gerar_derivados_brutos.py),medido
+fig2b_swap_polynomial_mean,-0.010095154809939555,BRUTO/runs_m1/*/metrics.json,medido
+fig2b_swap_polynomial_lo,-0.01152663463504068,BRUTO/runs_m1/*/metrics.json,medido
+fig2b_swap_polynomial_hi,-0.00866367498483843,BRUTO/runs_m1/*/metrics.json,medido
+fig2b_swap_ckks_mean,-0.010095012383940538,ANTERIOR/runs/*/metrics.json,medido
+fig2b_swap_ckks_lo,-0.01152677261628058,ANTERIOR/runs/*/metrics.json,medido
+fig2b_swap_ckks_hi,-0.008663252151600496,ANTERIOR/runs/*/metrics.json,medido
+fig2b_m1_polynomial_mean,-0.002428363283147106,BRUTO/runs_m1/*/metrics.json,medido
+fig2b_m1_polynomial_lo,-0.006482421053326538,BRUTO/runs_m1/*/metrics.json,medido
+fig2b_m1_polynomial_hi,0.0016256944870323264,BRUTO/runs_m1/*/metrics.json,medido
+fig2b_m1_ckks_mean,-0.0024280784311491053,BRUTO/runs_m1/*/metrics.json,medido
+fig2b_m1_ckks_lo,-0.00648209295047332,BRUTO/runs_m1/*/metrics.json,medido
+fig2b_m1_ckks_hi,0.0016259360881751093,BRUTO/runs_m1/*/metrics.json,medido
+c030_dauroc_mean,-0.00606649300189851,data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido
+c030_dauroc_lo,-0.009000853696014024,data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido
+c030_dauroc_hi,-0.0031321323077829954,data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido
+m1g7_minus_c030_mean,0.0036384145707494043,data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido
+m1g7_minus_c030_lo,0.00096820772411355,data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido
+m1g7_minus_c030_hi,0.006308621417385259,data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido
+m1g7_minus_c030_t_p,0.01308896843253211,data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json,medido
+m1g7_minus_c030_signflip_p,0.021484375,"data/results/m2_apollo/c030.json x BRUTO/runs_m1/*/metrics.json (permutação exata de sinais, bilateral)",medido
+fig2a_n_patients,2268.0,data/raw/physionet2012/Outcomes-*.txt x divisão do teste,medido
+fig2a_prevalence,0.1455026455026455,idem,medido
+check_fig2a_relu_vs_fig9,2.7755575615628914e-17,fig9_decision_curve_vs_scores.csv,medido
+check_fig2a_scores_vs_fig9,0.0,fig9_decision_curve_vs_scores.csv,medido
+check_fig2a_swap_vs_fig9_ckks,4.589137242198664e-05,fig9_decision_curve_vs_scores.csv,medido

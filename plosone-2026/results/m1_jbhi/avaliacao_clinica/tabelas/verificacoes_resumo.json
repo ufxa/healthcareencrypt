@@ -1,0 +1,7 @@
+{
+ "plaintext": 4.9994470369130184e-11,
+ "relu_swap_poly7_cleartext": 4.999822778017915e-11,
+ "he_aat7": 2.460268182624681e-05,
+ "he_aat3": 2.0870193486066668e-05,
+ "labels_match": true
+}

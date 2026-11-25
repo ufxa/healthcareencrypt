@@ -1,0 +1,17 @@
+{
+ "fits": {
+  "SAPS-I": {
+   "intercept": -3.7600985109140628,
+   "coef": 0.12141822532238988,
+   "n_train": 9165
+  },
+  "SOFA": {
+   "intercept": -2.7598114035534955,
+   "coef": 0.13208352404630935,
+   "n_train": 9274
+  }
+ },
+ "test_patients_total": 2400,
+ "test_patients_with_both_scores": 2268,
+ "excluded_missing_score": 132
+}
