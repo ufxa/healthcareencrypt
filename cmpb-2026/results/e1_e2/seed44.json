@@ -1,0 +1,524 @@
+{
+ "seed": 44,
+ "split_seed": 42,
+ "versions": {
+  "torch": "2.12.1+cu130",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3",
+  "scikit-learn": "1.9.0",
+  "python": "3.13.13"
+ },
+ "chebyshev_a5_linf": 0.21367607888950713,
+ "chebyshev_a5_rmse": 0.05639610389443685,
+ "torch_threads": 3,
+ "arms": {
+  "original": {
+   "auroc": {
+    "relu": {
+     "val": 0.8411632712791904,
+     "test": 0.8282014872122817,
+     "ext": 0.7363776505379727
+    },
+    "swap7": {
+     "val": 0.8246312671284513,
+     "test": 0.8230627571679445,
+     "ext": 0.7855659724406971
+    },
+    "m1_7": {
+     "val": 0.8402054083777527,
+     "test": 0.837885030885078,
+     "ext": 0.7701818410621027
+    },
+    "gbdt": {
+     "val": 0.8429814369717342,
+     "test": 0.8379078190449198,
+     "ext": 0.7963883470710376
+    },
+    "gbdt_nativo": {
+     "val": 0.8425468510257116,
+     "test": 0.8450134521356065,
+     "ext": 0.8017838041905242
+    }
+   },
+   "meta": {
+    "swap7": {
+     "max_abs_preactivation": {
+      "val": 2.555823792615965,
+      "test": 2.768207862592826,
+      "ext": 2.5387576769251696
+     }
+    },
+    "m1_7": {
+     "selected": {
+      "init": "finetune",
+      "lambda": 0.0,
+      "val_auroc": 0.8402054083777527,
+      "rule": "best validation AUROC, in-domain"
+     },
+     "grid": [
+      {
+       "init": "scratch",
+       "lambda": 0.0,
+       "lr": 0.0005,
+       "max_epochs": 60,
+       "epochs_run": 36,
+       "status": "ok",
+       "val_auroc": 0.836817411818964,
+       "best_epoch": 27,
+       "val_max_abs_preactivation": 3.304009471168119,
+       "val_in_domain": true
+      },
+      {
+       "init": "scratch",
+       "lambda": 0.01,
+       "lr": 0.0005,
+       "max_epochs": 60,
+       "epochs_run": 36,
+       "status": "ok",
+       "val_auroc": 0.836817411818964,
+       "best_epoch": 27,
+       "val_max_abs_preactivation": 3.304009471168119,
+       "val_in_domain": true
+      },
+      {
+       "init": "finetune",
+       "lambda": 0.0,
+       "lr": 0.0001,
+       "max_epochs": 40,
+       "epochs_run": 39,
+       "status": "ok",
+       "val_auroc": 0.8402054083777527,
+       "best_epoch": 30,
+       "val_max_abs_preactivation": 3.1208425490648524,
+       "val_in_domain": true
+      },
+      {
+       "init": "finetune",
+       "lambda": 0.01,
+       "lr": 0.0001,
+       "max_epochs": 40,
+       "epochs_run": 39,
+       "status": "ok",
+       "val_auroc": 0.8402054083777527,
+       "best_epoch": 30,
+       "val_max_abs_preactivation": 3.1208425490648524,
+       "val_in_domain": true
+      }
+     ],
+     "max_abs_preactivation": {
+      "val": 3.1208425490648524,
+      "test": 3.4615718576533108,
+      "ext": 2.9934123626203886
+     }
+    },
+    "gbdt": {
+     "selected": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "max_iter": 500,
+      "val_auroc": 0.8429814369717342
+     },
+     "grid": [
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 15,
+       "max_iter": 200,
+       "val_auroc": 0.8381300387579711
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 15,
+       "max_iter": 500,
+       "val_auroc": 0.8429814369717342
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 31,
+       "max_iter": 200,
+       "val_auroc": 0.8366932444058146
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 31,
+       "max_iter": 500,
+       "val_auroc": 0.8344848382719444
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 15,
+       "max_iter": 200,
+       "val_auroc": 0.8335979281780206
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 15,
+       "max_iter": 500,
+       "val_auroc": 0.837455987086589
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 31,
+       "max_iter": 200,
+       "val_auroc": 0.8328617928000639
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 31,
+       "max_iter": 500,
+       "val_auroc": 0.8361788365513387
+      }
+     ]
+    },
+    "gbdt_nativo": {
+     "selected": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "max_iter": 500,
+      "val_auroc": 0.8425468510257116
+     },
+     "grid": [
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 15,
+       "max_iter": 200,
+       "val_auroc": 0.8408351145444387
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 15,
+       "max_iter": 500,
+       "val_auroc": 0.8360901455419464
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 31,
+       "max_iter": 200,
+       "val_auroc": 0.8406843398284716
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 31,
+       "max_iter": 500,
+       "val_auroc": 0.8425468510257116
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 15,
+       "max_iter": 200,
+       "val_auroc": 0.83279083999255
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 15,
+       "max_iter": 500,
+       "val_auroc": 0.8335624517742636
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 31,
+       "max_iter": 200,
+       "val_auroc": 0.8320724428164717
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 31,
+       "max_iter": 500,
+       "val_auroc": 0.8347420421991824
+      }
+     ]
+    },
+    "relu": {
+     "best_epoch": 17
+    }
+   },
+   "high_missing": [
+    "height_cm",
+    "albumin_mean",
+    "alp_mean",
+    "alt_mean",
+    "ast_mean",
+    "bilirubin_mean",
+    "cholesterol_mean",
+    "lactate_mean",
+    "resprate_mean",
+    "sao2_mean",
+    "tropi_mean",
+    "tropt_mean",
+    "resp_rate_max"
+   ],
+   "wall_s": 211.41223011400143
+  },
+  "isolado": {
+   "auroc": {
+    "relu": {
+     "val": 0.8401876701758743,
+     "test": 0.8360605538377398,
+     "ext": 0.771676209652048
+    },
+    "swap7": {
+     "val": 0.8286578389548651,
+     "test": 0.8255509393706766,
+     "ext": 0.7845120493298937
+    },
+    "m1_7": {
+     "val": 0.8372076522602904,
+     "test": 0.8262374326859121,
+     "ext": 0.774476184483735
+    },
+    "gbdt": {
+     "val": 0.8402231465796314,
+     "test": 0.8370005654312161,
+     "ext": 0.7932737683256779
+    },
+    "gbdt_nativo": {
+     "val": 0.8425468510257116,
+     "test": 0.8450134521356065,
+     "ext": 0.8017838041905242
+    }
+   },
+   "meta": {
+    "swap7": {
+     "max_abs_preactivation": {
+      "val": 3.0482330350936087,
+      "test": 3.41485812783702,
+      "ext": 2.775062463116287
+     }
+    },
+    "m1_7": {
+     "selected": {
+      "init": "scratch",
+      "lambda": 0.0,
+      "val_auroc": 0.8372076522602904,
+      "rule": "best validation AUROC, in-domain"
+     },
+     "grid": [
+      {
+       "init": "scratch",
+       "lambda": 0.0,
+       "lr": 0.0005,
+       "max_epochs": 60,
+       "epochs_run": 36,
+       "status": "ok",
+       "val_auroc": 0.8372076522602904,
+       "best_epoch": 27,
+       "val_max_abs_preactivation": 3.286134480296848,
+       "val_in_domain": true
+      },
+      {
+       "init": "scratch",
+       "lambda": 0.01,
+       "lr": 0.0005,
+       "max_epochs": 60,
+       "epochs_run": 36,
+       "status": "ok",
+       "val_auroc": 0.8372076522602904,
+       "best_epoch": 27,
+       "val_max_abs_preactivation": 3.286134480296848,
+       "val_in_domain": true
+      },
+      {
+       "init": "finetune",
+       "lambda": 0.0,
+       "lr": 0.0001,
+       "max_epochs": 40,
+       "epochs_run": 40,
+       "status": "ok",
+       "val_auroc": 0.8370923539480802,
+       "best_epoch": 39,
+       "val_max_abs_preactivation": 3.625572207136324,
+       "val_in_domain": true
+      },
+      {
+       "init": "finetune",
+       "lambda": 0.01,
+       "lr": 0.0001,
+       "max_epochs": 40,
+       "epochs_run": 40,
+       "status": "ok",
+       "val_auroc": 0.8370923539480802,
+       "best_epoch": 39,
+       "val_max_abs_preactivation": 3.625572207136324,
+       "val_in_domain": true
+      }
+     ],
+     "max_abs_preactivation": {
+      "val": 3.286134480296848,
+      "test": 3.806023412593706,
+      "ext": 2.654430423667142
+     }
+    },
+    "gbdt": {
+     "selected": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "max_iter": 500,
+      "val_auroc": 0.8402231465796314
+     },
+     "grid": [
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 15,
+       "max_iter": 200,
+       "val_auroc": 0.838910519640624
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 15,
+       "max_iter": 500,
+       "val_auroc": 0.8402231465796314
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 31,
+       "max_iter": 200,
+       "val_auroc": 0.835176628145205
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 31,
+       "max_iter": 500,
+       "val_auroc": 0.8374737252884675
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 15,
+       "max_iter": 200,
+       "val_auroc": 0.8275580704383998
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 15,
+       "max_iter": 500,
+       "val_auroc": 0.826635683940719
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 31,
+       "max_iter": 200,
+       "val_auroc": 0.8342808489503419
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 31,
+       "max_iter": 500,
+       "val_auroc": 0.8314249984479074
+      }
+     ]
+    },
+    "gbdt_nativo": {
+     "selected": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "max_iter": 500,
+      "val_auroc": 0.8425468510257116
+     },
+     "grid": [
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 15,
+       "max_iter": 200,
+       "val_auroc": 0.8408351145444387
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 15,
+       "max_iter": 500,
+       "val_auroc": 0.8360901455419464
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 31,
+       "max_iter": 200,
+       "val_auroc": 0.8406843398284716
+      },
+      {
+       "learning_rate": 0.05,
+       "max_leaf_nodes": 31,
+       "max_iter": 500,
+       "val_auroc": 0.8425468510257116
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 15,
+       "max_iter": 200,
+       "val_auroc": 0.83279083999255
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 15,
+       "max_iter": 500,
+       "val_auroc": 0.8335624517742636
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 31,
+       "max_iter": 200,
+       "val_auroc": 0.8320724428164717
+      },
+      {
+       "learning_rate": 0.1,
+       "max_leaf_nodes": 31,
+       "max_iter": 500,
+       "val_auroc": 0.8347420421991824
+      }
+     ]
+    },
+    "relu": {
+     "best_epoch": 8
+    }
+   },
+   "high_missing": [
+    "height_cm",
+    "albumin_mean",
+    "alp_mean",
+    "alt_mean",
+    "ast_mean",
+    "bilirubin_mean",
+    "cholesterol_mean",
+    "lactate_mean",
+    "resprate_mean",
+    "sao2_mean",
+    "tropi_mean",
+    "tropt_mean",
+    "resp_rate_max"
+   ],
+   "wall_s": 195.66926162500022
+  }
+ },
+ "controle_sensibilidade_preproc": {
+  "original": {
+   "relu": {
+    "guardado": 0.8282014872122817,
+    "agora": 0.8282014872122817,
+    "dif": 0.0
+   },
+   "swap7": {
+    "guardado": 0.8230627571679445,
+    "agora": 0.8230627571679445,
+    "dif": 0.0
+   },
+   "m1_7": {
+    "guardado": 0.837885030885078,
+    "agora": 0.837885030885078,
+    "dif": 0.0
+   }
+  },
+  "isolado": {
+   "relu": {
+    "guardado": 0.8360605538377398,
+    "agora": 0.8360605538377398,
+    "dif": 0.0
+   },
+   "swap7": {
+    "guardado": 0.8255509393706766,
+    "agora": 0.8255509393706766,
+    "dif": 0.0
+   },
+   "m1_7": {
+    "guardado": 0.8262374326859121,
+    "agora": 0.8262374326859121,
+    "dif": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "split_seed": 1014,
+ "train_seed": 1014,
+ "arm": "isolado",
+ "versions": {
+  "torch": "2.12.1+cu130",
+  "numpy": "2.5.0",
+  "pandas": "3.0.3",
+  "scikit-learn": "1.9.0",
+  "python": "3.13.13"
+ },
+ "n_test": 2400,
+ "n_test_deaths": 341,
+ "high_missing": [
+  "height_cm",
+  "albumin_mean",
+  "alp_mean",
+  "alt_mean",
+  "ast_mean",
+  "bilirubin_mean",
+  "cholesterol_mean",
+  "lactate_mean",
+  "resprate_mean",
+  "sao2_mean",
+  "tropi_mean",
+  "tropt_mean",
+  "resp_rate_max"
+ ],
+ "auroc": {
+  "relu": {
+   "val": 0.8616863708525867,
+   "test": 0.8327149671209582
+  },
+  "swap7": {
+   "val": 0.8576154535214765,
+   "test": 0.8260323392473355
+  },
+  "m1_7": {
+   "val": 0.8580500394674992,
+   "test": 0.8297809915413199
+  },
+  "gbdt_nativo": {
+   "val": 0.8686397459889491,
+   "test": 0.8619222667382593
+  }
+ },
+ "m1_selected": {
+  "init": "finetune",
+  "lambda": 0.0,
+  "val_auroc": 0.8580500394674992,
+  "rule": "best validation AUROC, in-domain"
+ },
+ "m1_grid": [
+  {
+   "init": "scratch",
+   "lambda": 0.0,
+   "lr": 0.0005,
+   "max_epochs": 60,
+   "epochs_run": 19,
+   "status": "ok",
+   "val_auroc": 0.8558150260308113,
+   "best_epoch": 10,
+   "val_max_abs_preactivation": 3.0390250538572454,
+   "val_in_domain": true
+  },
+  {
+   "init": "scratch",
+   "lambda": 0.01,
+   "lr": 0.0005,
+   "max_epochs": 60,
+   "epochs_run": 19,
+   "status": "ok",
+   "val_auroc": 0.8558150260308113,
+   "best_epoch": 10,
+   "val_max_abs_preactivation": 3.0390250538572454,
+   "val_in_domain": true
+  },
+  {
+   "init": "finetune",
+   "lambda": 0.0,
+   "lr": 0.0001,
+   "max_epochs": 40,
+   "epochs_run": 21,
+   "status": "ok",
+   "val_auroc": 0.8580500394674992,
+   "best_epoch": 12,
+   "val_max_abs_preactivation": 2.8457979305991215,
+   "val_in_domain": true
+  },
+  {
+   "init": "finetune",
+   "lambda": 0.01,
+   "lr": 0.0001,
+   "max_epochs": 40,
+   "epochs_run": 21,
+   "status": "ok",
+   "val_auroc": 0.8580500394674992,
+   "best_epoch": 12,
+   "val_max_abs_preactivation": 2.8457979305991215,
+   "val_in_domain": true
+  }
+ ],
+ "gbdt_nativo_selected": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 31,
+  "max_iter": 200,
+  "val_auroc": 0.8686397459889491
+ },
+ "wall_s": 145.72411039200006
+}
